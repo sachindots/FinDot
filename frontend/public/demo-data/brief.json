@@ -1,0 +1,266 @@
+{
+  "has_holdings": true,
+  "market_pulse": {
+    "indices": [
+      {
+        "symbol": "^NSEI",
+        "name": "NIFTY 50",
+        "ltp": 25963.349609375,
+        "prev_close": 25935.349609375,
+        "day_change": 28.0,
+        "day_change_pct": 0.10796075789114745,
+        "week52_high": 26373.19921875,
+        "week52_low": 22179.900390625,
+        "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+        "description": "Broad Indian top-50 benchmark"
+      },
+      {
+        "symbol": "^BSESN",
+        "name": "SENSEX",
+        "ltp": 84492.7890625,
+        "prev_close": 84406.9375,
+        "day_change": 85.8515625,
+        "day_change_pct": 0.10171150031358502,
+        "week52_high": null,
+        "week52_low": null,
+        "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+        "description": "30-stock BSE blue-chip index"
+      },
+      {
+        "symbol": "^NSEBANK",
+        "name": "BANK NIFTY",
+        "ltp": 64295.94921875,
+        "prev_close": 64155.6484375,
+        "day_change": 140.30078125,
+        "day_change_pct": 0.21868811970107366,
+        "week52_high": null,
+        "week52_low": null,
+        "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+        "description": "Indian banking & financial bellwether"
+      },
+      {
+        "symbol": "^CNXIT",
+        "name": "NIFTY IT",
+        "ltp": 35143.75,
+        "prev_close": 34655.8984375,
+        "day_change": 487.8515625,
+        "day_change_pct": 1.4077013856091867,
+        "week52_high": null,
+        "week52_low": null,
+        "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+        "description": "Indian IT exporters index"
+      },
+      {
+        "symbol": "^INDIAVIX",
+        "name": "INDIA VIX",
+        "ltp": 14.432499885559082,
+        "prev_close": 14.430000305175781,
+        "day_change": 0.0024995803833007812,
+        "day_change_pct": 0.017322109012043656,
+        "week52_high": null,
+        "week52_low": null,
+        "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+        "description": "Market fear / expected 30-day volatility"
+      }
+    ],
+    "mood": {
+      "label": "Calm / Range-Bound",
+      "color": "sky",
+      "guidance": "Markets are steady with low volatility (VIX 14.4). Ideal time to study fundamentals, rebalance laggards, and build your watchlist.",
+      "vix": 14.43
+    },
+    "fetched_at": "2026-12-09T14:22:41.190045+00:00"
+  },
+  "portfolio_snapshot": {
+    "holdings_count": 12,
+    "invested": 427665.0,
+    "current_value": 431382.0,
+    "net_pnl": 3717.0,
+    "net_chg_pct": 0.87,
+    "day_pnl": 990.4,
+    "day_chg_pct": 0.23,
+    "top_gainers_today": [
+      {
+        "symbol": "INFY",
+        "ltp": 1252.8,
+        "day_chg_pct": 1.94,
+        "net_chg_pct": -17.58
+      },
+      {
+        "symbol": "TCS",
+        "ltp": 2693.0,
+        "day_chg_pct": 0.97,
+        "net_chg_pct": -28.76
+      },
+      {
+        "symbol": "BAJFINANCE",
+        "ltp": 1090.9,
+        "day_chg_pct": 0.96,
+        "net_chg_pct": 58.1
+      }
+    ],
+    "top_losers_today": [
+      {
+        "symbol": "ASHOKLEY",
+        "ltp": 149.92,
+        "day_chg_pct": -1.23,
+        "net_chg_pct": 5.58
+      },
+      {
+        "symbol": "BPCL",
+        "ltp": 297.15,
+        "day_chg_pct": -0.78,
+        "net_chg_pct": -14.61
+      },
+      {
+        "symbol": "HDFCBANK",
+        "ltp": 866.5,
+        "day_chg_pct": -0.51,
+        "net_chg_pct": -12.03
+      }
+    ]
+  },
+  "insights": [
+    {
+      "id": 2,
+      "insight_key": "deep_drawdown_review",
+      "category": "Risk Review",
+      "severity": "critical",
+      "title": "2 holding(s) are down 18%+ below buy cost",
+      "body": "ABFRL, TCS are sitting well below your average cost. Remember drawdown math: a -35% drop needs +54% just to break even. Review business fundamentals before averaging down.",
+      "linked_symbols": [
+        "ABFRL",
+        "TCS"
+      ],
+      "linked_lesson_id": "drawdown_math",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445405+00:00"
+    },
+    {
+      "id": 5,
+      "insight_key": "disposition_effect",
+      "category": "Trading Psychology",
+      "severity": "warning",
+      "title": "Disposition Pattern (8.5x): Losers held 356d vs Winners 42d",
+      "body": "Your closed trade history shows losing positions are held noticeably longer than winning trades. Letting strong winners compound with trailing stops while reviewing losers earlier can improve payoff.",
+      "linked_symbols": [],
+      "linked_lesson_id": "disposition_effect",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445489+00:00"
+    },
+    {
+      "id": 3,
+      "insight_key": "correlation_cluster",
+      "category": "Hidden Overlap",
+      "severity": "warning",
+      "title": "BPCL and IOC move together (r = 0.86)",
+      "body": "These two holdings share 11.7% combined weight and high daily correlation (0.86). They respond to similar macro drivers rather than providing independent diversification.",
+      "linked_symbols": [
+        "BPCL",
+        "IOC"
+      ],
+      "linked_lesson_id": "correlation_clusters",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445444+00:00"
+    },
+    {
+      "id": 6,
+      "insight_key": "tax_harvesting",
+      "category": "Tax Efficiency",
+      "severity": "positive",
+      "title": "Potential \u20b94,608 STCG tax offset available",
+      "body": "Against your \u20b923,040 realized short-term gains, harvesting weak unrealized losers (TCS, INFY, ABFRL, ITC) could lower your 20% STCG bill while freeing capital.",
+      "linked_symbols": [
+        "TCS",
+        "INFY",
+        "ABFRL",
+        "ITC"
+      ],
+      "linked_lesson_id": "indian_tax_harvesting",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445514+00:00"
+    },
+    {
+      "id": 4,
+      "insight_key": "downtrend_200dma",
+      "category": "Trend Health",
+      "severity": "info",
+      "title": "3 stock(s) are currently below their 200-DMA",
+      "body": "Stocks trading below both their 50-day and 200-day moving averages (such as ASHOKLEY, BPCL, ABFRL) face overhead selling pressure. Wait for trend stabilization before adding fresh money.",
+      "linked_symbols": [
+        "ASHOKLEY",
+        "BPCL",
+        "ABFRL"
+      ],
+      "linked_lesson_id": "moving_averages",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445471+00:00"
+    },
+    {
+      "id": 1,
+      "insight_key": "sector_concentration",
+      "category": "Concentration",
+      "severity": "info",
+      "title": "Financial Services makes up 34.6% of your live portfolio",
+      "body": "Your largest sector exposure is Financial Services across 3 stocks. Keeping single-sector exposure below 25\u201330% reduces shock if industry regulations or cycles turn.",
+      "linked_symbols": [
+        "BAJFINANCE",
+        "HDFCBANK",
+        "ICICIBANK"
+      ],
+      "linked_lesson_id": "pe_and_sectors",
+      "is_read": 0,
+      "created_at": "2026-12-09T14:22:41.445281+00:00"
+    }
+  ],
+  "unread_insights_count": 6,
+  "lesson_of_day": {
+    "id": "pe_and_sectors",
+    "track": "market_basics",
+    "track_label": "Market Foundations",
+    "title": "Understanding P/E Ratios & Sector Concentration",
+    "read_time_min": 3,
+    "difficulty": "Beginner",
+    "summary": "Learn why valuation multiples differ across sectors and why putting too much money in one sector increases hidden risk.",
+    "core_concept": "Price-to-Earnings (P/E) tells you how many rupees investors pay for \u20b91 of a company's annual profit. High-growth sectors (like Consumer or Defense) often trade at higher P/E ratios than cyclical or PSU sectors (like Energy or Metals). Sector concentration happens when 30%+ of your portfolio sits in a single sector \u2014 one policy or macro shock can hit multiple stocks at once.",
+    "indian_example": "Holding HDFC Bank, Kotak Bank, Bajaj Finance, and AU Bank together may feel like four separate bets, yet all four depend heavily on RBI interest rates and Indian credit cycles.",
+    "checklist": [
+      "Compare a stock's P/E against peers in the same sector, never across unrelated industries.",
+      "Keep any single sector below 25\u201330% of your total equity portfolio.",
+      "Notice whether your biggest unrealized losses are clustered in one struggling sector."
+    ],
+    "trigger_key": "sector_concentration",
+    "quiz": [
+      {
+        "question": "Why is comparing a PSU bank's P/E directly to an FMCG company's P/E misleading?",
+        "options": [
+          "Different sectors have different growth durability, capital needs, and return on equity",
+          "Banks do not report earnings in India",
+          "FMCG stocks cannot go down"
+        ],
+        "correct_index": 0,
+        "explanation": "Valuation multiples depend on growth visibility and capital intensity, so P/E should always be compared within the same industry."
+      },
+      {
+        "question": "What is the main risk of holding 40% of your portfolio in a single sector?",
+        "options": [
+          "Higher brokerage fees",
+          "One sector-wide regulation or cycle downturn can drag down nearly half your money",
+          "Your dividends get taxed twice"
+        ],
+        "correct_index": 1,
+        "explanation": "Sector concentration reduces true diversification because stocks in the same sector share common macro drivers."
+      }
+    ],
+    "status": "not_started",
+    "quiz_score": 0,
+    "completed_at": null,
+    "recommended": true,
+    "recommendation_reason": "Financial Services makes up 34.6% of your live portfolio"
+  },
+  "learning_progress": {
+    "completed_count": 0,
+    "total_lessons": 12,
+    "completion_pct": 0.0
+  }
+}

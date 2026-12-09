@@ -1,0 +1,2050 @@
+{
+  "metrics": {
+    "annualized_return_pct": -1.34,
+    "benchmark_return_pct": 1.59,
+    "annualized_volatility_pct": 16.5,
+    "benchmark_volatility_pct": 14.82,
+    "sharpe_ratio": -0.47,
+    "sortino_ratio": -0.78,
+    "beta": 1.05,
+    "alpha_pct": -2.66,
+    "max_drawdown_pct": -18.5,
+    "benchmark_max_drawdown_pct": -15.56,
+    "var_95_1d_pct": 1.58,
+    "var_95_1d_inr": 6817.74,
+    "cvar_95_1d_pct": 2.12,
+    "var_95_1m_inr": 31242.79,
+    "trading_days": 246
+  },
+  "equity_curve": [
+    {
+      "date": "2025-12-10",
+      "portfolio": 99.69,
+      "nifty50": 99.68,
+      "portfolio_dd": 0.0,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "portfolio": 99.96,
+      "nifty50": 100.23,
+      "portfolio_dd": 0.0,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "portfolio": 100.68,
+      "nifty50": 100.8,
+      "portfolio_dd": 0.0,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2025-12-15",
+      "portfolio": 100.95,
+      "nifty50": 100.73,
+      "portfolio_dd": 0.0,
+      "nifty50_dd": -0.08
+    },
+    {
+      "date": "2025-12-16",
+      "portfolio": 100.44,
+      "nifty50": 100.08,
+      "portfolio_dd": -0.5,
+      "nifty50_dd": -0.72
+    },
+    {
+      "date": "2025-12-17",
+      "portfolio": 100.37,
+      "nifty50": 99.92,
+      "portfolio_dd": -0.57,
+      "nifty50_dd": -0.88
+    },
+    {
+      "date": "2025-12-18",
+      "portfolio": 100.43,
+      "nifty50": 99.91,
+      "portfolio_dd": -0.52,
+      "nifty50_dd": -0.89
+    },
+    {
+      "date": "2025-12-19",
+      "portfolio": 100.94,
+      "nifty50": 100.49,
+      "portfolio_dd": -0.01,
+      "nifty50_dd": -0.31
+    },
+    {
+      "date": "2025-12-22",
+      "portfolio": 102.0,
+      "nifty50": 101.29,
+      "portfolio_dd": 0.0,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2025-12-23",
+      "portfolio": 101.93,
+      "nifty50": 101.31,
+      "portfolio_dd": -0.07,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2025-12-24",
+      "portfolio": 101.41,
+      "nifty50": 101.17,
+      "portfolio_dd": -0.58,
+      "nifty50_dd": -0.13
+    },
+    {
+      "date": "2025-12-26",
+      "portfolio": 100.77,
+      "nifty50": 100.78,
+      "portfolio_dd": -1.2,
+      "nifty50_dd": -0.52
+    },
+    {
+      "date": "2025-12-29",
+      "portfolio": 100.57,
+      "nifty50": 100.4,
+      "portfolio_dd": -1.4,
+      "nifty50_dd": -0.9
+    },
+    {
+      "date": "2025-12-30",
+      "portfolio": 100.33,
+      "nifty50": 100.38,
+      "portfolio_dd": -1.63,
+      "nifty50_dd": -0.91
+    },
+    {
+      "date": "2025-12-31",
+      "portfolio": 100.9,
+      "nifty50": 101.12,
+      "portfolio_dd": -1.08,
+      "nifty50_dd": -0.18
+    },
+    {
+      "date": "2026-01-01",
+      "portfolio": 100.31,
+      "nifty50": 101.19,
+      "portfolio_dd": -1.66,
+      "nifty50_dd": -0.12
+    },
+    {
+      "date": "2026-01-02",
+      "portfolio": 101.02,
+      "nifty50": 101.89,
+      "portfolio_dd": -0.97,
+      "nifty50_dd": 0.0
+    },
+    {
+      "date": "2026-01-05",
+      "portfolio": 100.31,
+      "nifty50": 101.59,
+      "portfolio_dd": -1.65,
+      "nifty50_dd": -0.3
+    },
+    {
+      "date": "2026-01-06",
+      "portfolio": 100.12,
+      "nifty50": 101.31,
+      "portfolio_dd": -1.85,
+      "nifty50_dd": -0.57
+    },
+    {
+      "date": "2026-01-07",
+      "portfolio": 100.32,
+      "nifty50": 101.17,
+      "portfolio_dd": -1.65,
+      "nifty50_dd": -0.71
+    },
+    {
+      "date": "2026-01-08",
+      "portfolio": 99.12,
+      "nifty50": 100.14,
+      "portfolio_dd": -2.83,
+      "nifty50_dd": -1.72
+    },
+    {
+      "date": "2026-01-09",
+      "portfolio": 98.49,
+      "nifty50": 99.39,
+      "portfolio_dd": -3.44,
+      "nifty50_dd": -2.45
+    },
+    {
+      "date": "2026-01-12",
+      "portfolio": 98.65,
+      "nifty50": 99.81,
+      "portfolio_dd": -3.28,
+      "nifty50_dd": -2.04
+    },
+    {
+      "date": "2026-01-13",
+      "portfolio": 98.46,
+      "nifty50": 99.58,
+      "portfolio_dd": -3.47,
+      "nifty50_dd": -2.26
+    },
+    {
+      "date": "2026-01-14",
+      "portfolio": 97.94,
+      "nifty50": 99.33,
+      "portfolio_dd": -3.98,
+      "nifty50_dd": -2.52
+    },
+    {
+      "date": "2026-01-15",
+      "portfolio": 97.94,
+      "nifty50": 99.33,
+      "portfolio_dd": -3.98,
+      "nifty50_dd": -2.52
+    },
+    {
+      "date": "2026-01-16",
+      "portfolio": 98.32,
+      "nifty50": 99.44,
+      "portfolio_dd": -3.6,
+      "nifty50_dd": -2.41
+    },
+    {
+      "date": "2026-01-19",
+      "portfolio": 97.93,
+      "nifty50": 99.02,
+      "portfolio_dd": -3.99,
+      "nifty50_dd": -2.82
+    },
+    {
+      "date": "2026-01-20",
+      "portfolio": 96.05,
+      "nifty50": 97.65,
+      "portfolio_dd": -5.84,
+      "nifty50_dd": -4.16
+    },
+    {
+      "date": "2026-01-21",
+      "portfolio": 95.62,
+      "nifty50": 97.36,
+      "portfolio_dd": -6.25,
+      "nifty50_dd": -4.45
+    },
+    {
+      "date": "2026-01-22",
+      "portfolio": 96.18,
+      "nifty50": 97.87,
+      "portfolio_dd": -5.7,
+      "nifty50_dd": -3.94
+    },
+    {
+      "date": "2026-01-23",
+      "portfolio": 95.71,
+      "nifty50": 96.94,
+      "portfolio_dd": -6.17,
+      "nifty50_dd": -4.86
+    },
+    {
+      "date": "2026-01-27",
+      "portfolio": 96.07,
+      "nifty50": 97.43,
+      "portfolio_dd": -5.81,
+      "nifty50_dd": -4.38
+    },
+    {
+      "date": "2026-01-28",
+      "portfolio": 96.83,
+      "nifty50": 98.08,
+      "portfolio_dd": -5.07,
+      "nifty50_dd": -3.74
+    },
+    {
+      "date": "2026-01-29",
+      "portfolio": 96.64,
+      "nifty50": 98.37,
+      "portfolio_dd": -5.26,
+      "nifty50_dd": -3.45
+    },
+    {
+      "date": "2026-01-30",
+      "portfolio": 96.34,
+      "nifty50": 97.99,
+      "portfolio_dd": -5.55,
+      "nifty50_dd": -3.83
+    },
+    {
+      "date": "2026-02-02",
+      "portfolio": 96.21,
+      "nifty50": 97.09,
+      "portfolio_dd": -5.68,
+      "nifty50_dd": -4.71
+    },
+    {
+      "date": "2026-02-03",
+      "portfolio": 99.04,
+      "nifty50": 99.57,
+      "portfolio_dd": -2.9,
+      "nifty50_dd": -2.28
+    },
+    {
+      "date": "2026-02-04",
+      "portfolio": 98.83,
+      "nifty50": 99.75,
+      "portfolio_dd": -3.11,
+      "nifty50_dd": -2.1
+    },
+    {
+      "date": "2026-02-05",
+      "portfolio": 98.63,
+      "nifty50": 99.24,
+      "portfolio_dd": -3.3,
+      "nifty50_dd": -2.6
+    },
+    {
+      "date": "2026-02-06",
+      "portfolio": 98.98,
+      "nifty50": 99.44,
+      "portfolio_dd": -2.96,
+      "nifty50_dd": -2.41
+    },
+    {
+      "date": "2026-02-09",
+      "portfolio": 99.25,
+      "nifty50": 100.11,
+      "portfolio_dd": -2.7,
+      "nifty50_dd": -1.75
+    },
+    {
+      "date": "2026-02-10",
+      "portfolio": 99.31,
+      "nifty50": 100.37,
+      "portfolio_dd": -2.63,
+      "nifty50_dd": -1.49
+    },
+    {
+      "date": "2026-02-11",
+      "portfolio": 98.93,
+      "nifty50": 100.44,
+      "portfolio_dd": -3.01,
+      "nifty50_dd": -1.42
+    },
+    {
+      "date": "2026-02-12",
+      "portfolio": 98.26,
+      "nifty50": 99.87,
+      "portfolio_dd": -3.67,
+      "nifty50_dd": -1.98
+    },
+    {
+      "date": "2026-02-13",
+      "portfolio": 97.36,
+      "nifty50": 98.57,
+      "portfolio_dd": -4.55,
+      "nifty50_dd": -3.26
+    },
+    {
+      "date": "2026-02-16",
+      "portfolio": 97.63,
+      "nifty50": 99.39,
+      "portfolio_dd": -4.28,
+      "nifty50_dd": -2.45
+    },
+    {
+      "date": "2026-02-17",
+      "portfolio": 98.03,
+      "nifty50": 99.56,
+      "portfolio_dd": -3.9,
+      "nifty50_dd": -2.29
+    },
+    {
+      "date": "2026-02-18",
+      "portfolio": 98.48,
+      "nifty50": 99.92,
+      "portfolio_dd": -3.45,
+      "nifty50_dd": -1.93
+    },
+    {
+      "date": "2026-02-19",
+      "portfolio": 97.07,
+      "nifty50": 98.51,
+      "portfolio_dd": -4.84,
+      "nifty50_dd": -3.32
+    },
+    {
+      "date": "2026-02-20",
+      "portfolio": 97.41,
+      "nifty50": 98.96,
+      "portfolio_dd": -4.5,
+      "nifty50_dd": -2.88
+    },
+    {
+      "date": "2026-02-23",
+      "portfolio": 97.71,
+      "nifty50": 99.51,
+      "portfolio_dd": -4.21,
+      "nifty50_dd": -2.34
+    },
+    {
+      "date": "2026-02-24",
+      "portfolio": 96.81,
+      "nifty50": 98.39,
+      "portfolio_dd": -5.09,
+      "nifty50_dd": -3.43
+    },
+    {
+      "date": "2026-02-25",
+      "portfolio": 97.32,
+      "nifty50": 98.62,
+      "portfolio_dd": -4.59,
+      "nifty50_dd": -3.21
+    },
+    {
+      "date": "2026-02-26",
+      "portfolio": 97.59,
+      "nifty50": 98.67,
+      "portfolio_dd": -4.33,
+      "nifty50_dd": -3.16
+    },
+    {
+      "date": "2026-02-27",
+      "portfolio": 96.53,
+      "nifty50": 97.44,
+      "portfolio_dd": -5.37,
+      "nifty50_dd": -4.37
+    },
+    {
+      "date": "2026-03-02",
+      "portfolio": 95.44,
+      "nifty50": 96.23,
+      "portfolio_dd": -6.43,
+      "nifty50_dd": -5.56
+    },
+    {
+      "date": "2026-03-04",
+      "portfolio": 93.95,
+      "nifty50": 94.74,
+      "portfolio_dd": -7.9,
+      "nifty50_dd": -7.02
+    },
+    {
+      "date": "2026-03-05",
+      "portfolio": 94.8,
+      "nifty50": 95.84,
+      "portfolio_dd": -7.06,
+      "nifty50_dd": -5.94
+    },
+    {
+      "date": "2026-03-06",
+      "portfolio": 93.6,
+      "nifty50": 94.62,
+      "portfolio_dd": -8.23,
+      "nifty50_dd": -7.13
+    },
+    {
+      "date": "2026-03-09",
+      "portfolio": 92.12,
+      "nifty50": 92.99,
+      "portfolio_dd": -9.69,
+      "nifty50_dd": -8.74
+    },
+    {
+      "date": "2026-03-10",
+      "portfolio": 92.54,
+      "nifty50": 93.89,
+      "portfolio_dd": -9.27,
+      "nifty50_dd": -7.85
+    },
+    {
+      "date": "2026-03-11",
+      "portfolio": 91.17,
+      "nifty50": 92.37,
+      "portfolio_dd": -10.62,
+      "nifty50_dd": -9.35
+    },
+    {
+      "date": "2026-03-12",
+      "portfolio": 90.21,
+      "nifty50": 91.48,
+      "portfolio_dd": -11.56,
+      "nifty50_dd": -10.21
+    },
+    {
+      "date": "2026-03-13",
+      "portfolio": 88.81,
+      "nifty50": 89.6,
+      "portfolio_dd": -12.93,
+      "nifty50_dd": -12.07
+    },
+    {
+      "date": "2026-03-16",
+      "portfolio": 89.18,
+      "nifty50": 90.59,
+      "portfolio_dd": -12.57,
+      "nifty50_dd": -11.09
+    },
+    {
+      "date": "2026-03-17",
+      "portfolio": 89.09,
+      "nifty50": 91.26,
+      "portfolio_dd": -12.66,
+      "nifty50_dd": -10.44
+    },
+    {
+      "date": "2026-03-18",
+      "portfolio": 89.75,
+      "nifty50": 92.02,
+      "portfolio_dd": -12.01,
+      "nifty50_dd": -9.69
+    },
+    {
+      "date": "2026-03-19",
+      "portfolio": 86.5,
+      "nifty50": 89.02,
+      "portfolio_dd": -15.2,
+      "nifty50_dd": -12.63
+    },
+    {
+      "date": "2026-03-20",
+      "portfolio": 87.2,
+      "nifty50": 89.45,
+      "portfolio_dd": -14.51,
+      "nifty50_dd": -12.21
+    },
+    {
+      "date": "2026-03-23",
+      "portfolio": 85.2,
+      "nifty50": 87.12,
+      "portfolio_dd": -16.47,
+      "nifty50_dd": -14.49
+    },
+    {
+      "date": "2026-03-24",
+      "portfolio": 86.73,
+      "nifty50": 88.67,
+      "portfolio_dd": -14.97,
+      "nifty50_dd": -12.98
+    },
+    {
+      "date": "2026-03-25",
+      "portfolio": 87.89,
+      "nifty50": 90.2,
+      "portfolio_dd": -13.84,
+      "nifty50_dd": -11.48
+    },
+    {
+      "date": "2026-03-27",
+      "portfolio": 86.02,
+      "nifty50": 88.31,
+      "portfolio_dd": -15.67,
+      "nifty50_dd": -13.33
+    },
+    {
+      "date": "2026-03-30",
+      "portfolio": 83.95,
+      "nifty50": 86.42,
+      "portfolio_dd": -17.7,
+      "nifty50_dd": -15.18
+    },
+    {
+      "date": "2026-04-01",
+      "portfolio": 84.67,
+      "nifty50": 87.77,
+      "portfolio_dd": -16.99,
+      "nifty50_dd": -13.86
+    },
+    {
+      "date": "2026-04-02",
+      "portfolio": 84.7,
+      "nifty50": 87.9,
+      "portfolio_dd": -16.96,
+      "nifty50_dd": -13.73
+    },
+    {
+      "date": "2026-04-06",
+      "portfolio": 85.29,
+      "nifty50": 88.89,
+      "portfolio_dd": -16.38,
+      "nifty50_dd": -12.76
+    },
+    {
+      "date": "2026-04-07",
+      "portfolio": 86.08,
+      "nifty50": 89.49,
+      "portfolio_dd": -15.61,
+      "nifty50_dd": -12.17
+    },
+    {
+      "date": "2026-04-08",
+      "portfolio": 89.73,
+      "nifty50": 92.87,
+      "portfolio_dd": -12.03,
+      "nifty50_dd": -8.85
+    },
+    {
+      "date": "2026-04-09",
+      "portfolio": 88.85,
+      "nifty50": 92.01,
+      "portfolio_dd": -12.89,
+      "nifty50_dd": -9.7
+    },
+    {
+      "date": "2026-04-10",
+      "portfolio": 89.44,
+      "nifty50": 93.08,
+      "portfolio_dd": -12.32,
+      "nifty50_dd": -8.65
+    },
+    {
+      "date": "2026-04-13",
+      "portfolio": 88.41,
+      "nifty50": 92.27,
+      "portfolio_dd": -13.33,
+      "nifty50_dd": -9.44
+    },
+    {
+      "date": "2026-04-15",
+      "portfolio": 90.25,
+      "nifty50": 93.78,
+      "portfolio_dd": -11.52,
+      "nifty50_dd": -7.97
+    },
+    {
+      "date": "2026-04-16",
+      "portfolio": 90.11,
+      "nifty50": 93.64,
+      "portfolio_dd": -11.66,
+      "nifty50_dd": -8.1
+    },
+    {
+      "date": "2026-04-17",
+      "portfolio": 90.4,
+      "nifty50": 94.25,
+      "portfolio_dd": -11.37,
+      "nifty50_dd": -7.5
+    },
+    {
+      "date": "2026-04-20",
+      "portfolio": 90.58,
+      "nifty50": 94.29,
+      "portfolio_dd": -11.19,
+      "nifty50_dd": -7.46
+    },
+    {
+      "date": "2026-04-21",
+      "portfolio": 91.44,
+      "nifty50": 95.11,
+      "portfolio_dd": -10.35,
+      "nifty50_dd": -6.65
+    },
+    {
+      "date": "2026-04-22",
+      "portfolio": 90.65,
+      "nifty50": 94.34,
+      "portfolio_dd": -11.13,
+      "nifty50_dd": -7.41
+    },
+    {
+      "date": "2026-04-23",
+      "portfolio": 89.37,
+      "nifty50": 93.55,
+      "portfolio_dd": -12.39,
+      "nifty50_dd": -8.19
+    },
+    {
+      "date": "2026-04-24",
+      "portfolio": 87.6,
+      "nifty50": 92.49,
+      "portfolio_dd": -14.12,
+      "nifty50_dd": -9.23
+    },
+    {
+      "date": "2026-04-27",
+      "portfolio": 89.0,
+      "nifty50": 93.24,
+      "portfolio_dd": -12.75,
+      "nifty50_dd": -8.49
+    },
+    {
+      "date": "2026-04-28",
+      "portfolio": 88.65,
+      "nifty50": 92.86,
+      "portfolio_dd": -13.09,
+      "nifty50_dd": -8.86
+    },
+    {
+      "date": "2026-04-29",
+      "portfolio": 89.29,
+      "nifty50": 93.57,
+      "portfolio_dd": -12.46,
+      "nifty50_dd": -8.17
+    },
+    {
+      "date": "2026-04-30",
+      "portfolio": 89.08,
+      "nifty50": 92.87,
+      "portfolio_dd": -12.66,
+      "nifty50_dd": -8.85
+    },
+    {
+      "date": "2026-05-04",
+      "portfolio": 89.43,
+      "nifty50": 93.34,
+      "portfolio_dd": -12.33,
+      "nifty50_dd": -8.39
+    },
+    {
+      "date": "2026-05-05",
+      "portfolio": 89.13,
+      "nifty50": 93.01,
+      "portfolio_dd": -12.62,
+      "nifty50_dd": -8.72
+    },
+    {
+      "date": "2026-05-06",
+      "portfolio": 90.66,
+      "nifty50": 94.16,
+      "portfolio_dd": -11.12,
+      "nifty50_dd": -7.59
+    },
+    {
+      "date": "2026-05-07",
+      "portfolio": 90.27,
+      "nifty50": 94.14,
+      "portfolio_dd": -11.5,
+      "nifty50_dd": -7.6
+    },
+    {
+      "date": "2026-05-08",
+      "portfolio": 89.68,
+      "nifty50": 93.56,
+      "portfolio_dd": -12.08,
+      "nifty50_dd": -8.18
+    },
+    {
+      "date": "2026-05-11",
+      "portfolio": 88.53,
+      "nifty50": 92.17,
+      "portfolio_dd": -13.21,
+      "nifty50_dd": -9.54
+    },
+    {
+      "date": "2026-05-12",
+      "portfolio": 86.4,
+      "nifty50": 90.48,
+      "portfolio_dd": -15.29,
+      "nifty50_dd": -11.2
+    },
+    {
+      "date": "2026-05-13",
+      "portfolio": 86.26,
+      "nifty50": 90.61,
+      "portfolio_dd": -15.43,
+      "nifty50_dd": -11.08
+    },
+    {
+      "date": "2026-05-14",
+      "portfolio": 86.7,
+      "nifty50": 91.68,
+      "portfolio_dd": -15.0,
+      "nifty50_dd": -10.02
+    },
+    {
+      "date": "2026-05-15",
+      "portfolio": 86.36,
+      "nifty50": 91.5,
+      "portfolio_dd": -15.34,
+      "nifty50_dd": -10.2
+    },
+    {
+      "date": "2026-05-18",
+      "portfolio": 86.65,
+      "nifty50": 91.53,
+      "portfolio_dd": -15.05,
+      "nifty50_dd": -10.17
+    },
+    {
+      "date": "2026-05-19",
+      "portfolio": 87.02,
+      "nifty50": 91.4,
+      "portfolio_dd": -14.68,
+      "nifty50_dd": -10.3
+    },
+    {
+      "date": "2026-05-20",
+      "portfolio": 87.46,
+      "nifty50": 91.56,
+      "portfolio_dd": -14.26,
+      "nifty50_dd": -10.14
+    },
+    {
+      "date": "2026-05-21",
+      "portfolio": 87.59,
+      "nifty50": 91.54,
+      "portfolio_dd": -14.13,
+      "nifty50_dd": -10.16
+    },
+    {
+      "date": "2026-05-22",
+      "portfolio": 87.68,
+      "nifty50": 91.79,
+      "portfolio_dd": -14.04,
+      "nifty50_dd": -9.91
+    },
+    {
+      "date": "2026-05-25",
+      "portfolio": 89.15,
+      "nifty50": 93.0,
+      "portfolio_dd": -12.6,
+      "nifty50_dd": -8.72
+    },
+    {
+      "date": "2026-05-26",
+      "portfolio": 88.29,
+      "nifty50": 92.55,
+      "portfolio_dd": -13.44,
+      "nifty50_dd": -9.17
+    },
+    {
+      "date": "2026-05-27",
+      "portfolio": 88.12,
+      "nifty50": 92.52,
+      "portfolio_dd": -13.61,
+      "nifty50_dd": -9.2
+    },
+    {
+      "date": "2026-05-29",
+      "portfolio": 86.41,
+      "nifty50": 91.13,
+      "portfolio_dd": -15.28,
+      "nifty50_dd": -10.56
+    },
+    {
+      "date": "2026-06-01",
+      "portfolio": 85.91,
+      "nifty50": 90.49,
+      "portfolio_dd": -15.77,
+      "nifty50_dd": -11.19
+    },
+    {
+      "date": "2026-06-02",
+      "portfolio": 86.51,
+      "nifty50": 90.88,
+      "portfolio_dd": -15.18,
+      "nifty50_dd": -10.81
+    },
+    {
+      "date": "2026-06-03",
+      "portfolio": 85.54,
+      "nifty50": 90.58,
+      "portfolio_dd": -16.13,
+      "nifty50_dd": -11.1
+    },
+    {
+      "date": "2026-06-04",
+      "portfolio": 85.53,
+      "nifty50": 90.62,
+      "portfolio_dd": -16.15,
+      "nifty50_dd": -11.06
+    },
+    {
+      "date": "2026-06-05",
+      "portfolio": 85.52,
+      "nifty50": 90.43,
+      "portfolio_dd": -16.16,
+      "nifty50_dd": -11.25
+    },
+    {
+      "date": "2026-06-08",
+      "portfolio": 84.29,
+      "nifty50": 89.49,
+      "portfolio_dd": -17.36,
+      "nifty50_dd": -12.18
+    },
+    {
+      "date": "2026-06-09",
+      "portfolio": 84.96,
+      "nifty50": 89.95,
+      "portfolio_dd": -16.71,
+      "nifty50_dd": -11.72
+    },
+    {
+      "date": "2026-06-10",
+      "portfolio": 84.99,
+      "nifty50": 89.84,
+      "portfolio_dd": -16.68,
+      "nifty50_dd": -11.83
+    },
+    {
+      "date": "2026-06-11",
+      "portfolio": 84.62,
+      "nifty50": 89.64,
+      "portfolio_dd": -17.04,
+      "nifty50_dd": -12.03
+    },
+    {
+      "date": "2026-06-12",
+      "portfolio": 87.16,
+      "nifty50": 91.42,
+      "portfolio_dd": -14.55,
+      "nifty50_dd": -10.28
+    },
+    {
+      "date": "2026-06-15",
+      "portfolio": 88.08,
+      "nifty50": 92.32,
+      "portfolio_dd": -13.65,
+      "nifty50_dd": -9.4
+    },
+    {
+      "date": "2026-06-16",
+      "portfolio": 88.84,
+      "nifty50": 92.84,
+      "portfolio_dd": -12.9,
+      "nifty50_dd": -8.89
+    },
+    {
+      "date": "2026-06-17",
+      "portfolio": 89.34,
+      "nifty50": 93.21,
+      "portfolio_dd": -12.41,
+      "nifty50_dd": -8.52
+    },
+    {
+      "date": "2026-06-18",
+      "portfolio": 89.21,
+      "nifty50": 93.53,
+      "portfolio_dd": -12.54,
+      "nifty50_dd": -8.21
+    },
+    {
+      "date": "2026-06-19",
+      "portfolio": 88.07,
+      "nifty50": 92.93,
+      "portfolio_dd": -13.66,
+      "nifty50_dd": -8.79
+    },
+    {
+      "date": "2026-06-22",
+      "portfolio": 88.69,
+      "nifty50": 93.28,
+      "portfolio_dd": -13.05,
+      "nifty50_dd": -8.45
+    },
+    {
+      "date": "2026-06-23",
+      "portfolio": 87.49,
+      "nifty50": 92.2,
+      "portfolio_dd": -14.23,
+      "nifty50_dd": -9.51
+    },
+    {
+      "date": "2026-06-24",
+      "portfolio": 89.15,
+      "nifty50": 92.96,
+      "portfolio_dd": -12.59,
+      "nifty50_dd": -8.76
+    },
+    {
+      "date": "2026-06-25",
+      "portfolio": 89.01,
+      "nifty50": 93.1,
+      "portfolio_dd": -12.74,
+      "nifty50_dd": -8.63
+    },
+    {
+      "date": "2026-06-29",
+      "portfolio": 88.5,
+      "nifty50": 92.67,
+      "portfolio_dd": -13.23,
+      "nifty50_dd": -9.05
+    },
+    {
+      "date": "2026-06-30",
+      "portfolio": 88.0,
+      "nifty50": 92.36,
+      "portfolio_dd": -13.73,
+      "nifty50_dd": -9.35
+    },
+    {
+      "date": "2026-07-01",
+      "portfolio": 88.25,
+      "nifty50": 92.9,
+      "portfolio_dd": -13.48,
+      "nifty50_dd": -8.82
+    },
+    {
+      "date": "2026-07-02",
+      "portfolio": 89.55,
+      "nifty50": 93.56,
+      "portfolio_dd": -12.21,
+      "nifty50_dd": -8.18
+    },
+    {
+      "date": "2026-07-03",
+      "portfolio": 90.11,
+      "nifty50": 93.93,
+      "portfolio_dd": -11.66,
+      "nifty50_dd": -7.82
+    },
+    {
+      "date": "2026-07-06",
+      "portfolio": 90.58,
+      "nifty50": 94.55,
+      "portfolio_dd": -11.2,
+      "nifty50_dd": -7.21
+    },
+    {
+      "date": "2026-07-07",
+      "portfolio": 90.78,
+      "nifty50": 94.42,
+      "portfolio_dd": -11.0,
+      "nifty50_dd": -7.33
+    },
+    {
+      "date": "2026-07-08",
+      "portfolio": 88.66,
+      "nifty50": 92.42,
+      "portfolio_dd": -13.08,
+      "nifty50_dd": -9.29
+    },
+    {
+      "date": "2026-07-09",
+      "portfolio": 88.92,
+      "nifty50": 92.74,
+      "portfolio_dd": -12.83,
+      "nifty50_dd": -8.99
+    },
+    {
+      "date": "2026-07-10",
+      "portfolio": 89.9,
+      "nifty50": 93.68,
+      "portfolio_dd": -11.86,
+      "nifty50_dd": -8.06
+    },
+    {
+      "date": "2026-07-13",
+      "portfolio": 90.43,
+      "nifty50": 93.7,
+      "portfolio_dd": -11.34,
+      "nifty50_dd": -8.04
+    },
+    {
+      "date": "2026-07-14",
+      "portfolio": 89.82,
+      "nifty50": 93.08,
+      "portfolio_dd": -11.94,
+      "nifty50_dd": -8.65
+    },
+    {
+      "date": "2026-07-15",
+      "portfolio": 90.33,
+      "nifty50": 93.18,
+      "portfolio_dd": -11.45,
+      "nifty50_dd": -8.55
+    },
+    {
+      "date": "2026-07-16",
+      "portfolio": 90.58,
+      "nifty50": 93.16,
+      "portfolio_dd": -11.19,
+      "nifty50_dd": -8.57
+    },
+    {
+      "date": "2026-07-17",
+      "portfolio": 91.64,
+      "nifty50": 94.17,
+      "portfolio_dd": -10.15,
+      "nifty50_dd": -7.57
+    },
+    {
+      "date": "2026-07-20",
+      "portfolio": 91.49,
+      "nifty50": 93.8,
+      "portfolio_dd": -10.31,
+      "nifty50_dd": -7.94
+    },
+    {
+      "date": "2026-07-21",
+      "portfolio": 91.08,
+      "nifty50": 93.61,
+      "portfolio_dd": -10.71,
+      "nifty50_dd": -8.13
+    },
+    {
+      "date": "2026-07-22",
+      "portfolio": 90.08,
+      "nifty50": 92.87,
+      "portfolio_dd": -11.69,
+      "nifty50_dd": -8.86
+    },
+    {
+      "date": "2026-07-23",
+      "portfolio": 89.54,
+      "nifty50": 92.38,
+      "portfolio_dd": -12.21,
+      "nifty50_dd": -9.34
+    },
+    {
+      "date": "2026-07-24",
+      "portfolio": 89.23,
+      "nifty50": 91.98,
+      "portfolio_dd": -12.52,
+      "nifty50_dd": -9.73
+    },
+    {
+      "date": "2026-07-27",
+      "portfolio": 90.68,
+      "nifty50": 92.86,
+      "portfolio_dd": -11.1,
+      "nifty50_dd": -8.86
+    },
+    {
+      "date": "2026-07-28",
+      "portfolio": 91.01,
+      "nifty50": 92.82,
+      "portfolio_dd": -10.77,
+      "nifty50_dd": -8.9
+    },
+    {
+      "date": "2026-07-29",
+      "portfolio": 91.92,
+      "nifty50": 93.85,
+      "portfolio_dd": -9.88,
+      "nifty50_dd": -7.89
+    },
+    {
+      "date": "2026-07-30",
+      "portfolio": 92.06,
+      "nifty50": 94.11,
+      "portfolio_dd": -9.75,
+      "nifty50_dd": -7.64
+    },
+    {
+      "date": "2026-07-31",
+      "portfolio": 92.81,
+      "nifty50": 94.37,
+      "portfolio_dd": -9.01,
+      "nifty50_dd": -7.39
+    },
+    {
+      "date": "2026-08-03",
+      "portfolio": 94.77,
+      "nifty50": 95.88,
+      "portfolio_dd": -7.09,
+      "nifty50_dd": -5.9
+    },
+    {
+      "date": "2026-08-04",
+      "portfolio": 93.95,
+      "nifty50": 95.26,
+      "portfolio_dd": -7.9,
+      "nifty50_dd": -6.51
+    },
+    {
+      "date": "2026-08-05",
+      "portfolio": 93.89,
+      "nifty50": 95.3,
+      "portfolio_dd": -7.95,
+      "nifty50_dd": -6.47
+    },
+    {
+      "date": "2026-08-06",
+      "portfolio": 94.01,
+      "nifty50": 95.34,
+      "portfolio_dd": -7.83,
+      "nifty50_dd": -6.43
+    },
+    {
+      "date": "2026-08-07",
+      "portfolio": 93.39,
+      "nifty50": 95.09,
+      "portfolio_dd": -8.44,
+      "nifty50_dd": -6.68
+    },
+    {
+      "date": "2026-08-10",
+      "portfolio": 93.26,
+      "nifty50": 95.14,
+      "portfolio_dd": -8.56,
+      "nifty50_dd": -6.63
+    },
+    {
+      "date": "2026-08-11",
+      "portfolio": 92.99,
+      "nifty50": 94.71,
+      "portfolio_dd": -8.83,
+      "nifty50_dd": -7.05
+    },
+    {
+      "date": "2026-08-12",
+      "portfolio": 92.65,
+      "nifty50": 94.57,
+      "portfolio_dd": -9.17,
+      "nifty50_dd": -7.19
+    },
+    {
+      "date": "2026-08-13",
+      "portfolio": 92.25,
+      "nifty50": 94.41,
+      "portfolio_dd": -9.55,
+      "nifty50_dd": -7.34
+    },
+    {
+      "date": "2026-08-14",
+      "portfolio": 92.07,
+      "nifty50": 94.3,
+      "portfolio_dd": -9.74,
+      "nifty50_dd": -7.45
+    },
+    {
+      "date": "2026-08-17",
+      "portfolio": 91.5,
+      "nifty50": 93.99,
+      "portfolio_dd": -10.29,
+      "nifty50_dd": -7.75
+    },
+    {
+      "date": "2026-08-18",
+      "portfolio": 90.93,
+      "nifty50": 93.48,
+      "portfolio_dd": -10.86,
+      "nifty50_dd": -8.26
+    },
+    {
+      "date": "2026-08-19",
+      "portfolio": 90.48,
+      "nifty50": 93.18,
+      "portfolio_dd": -11.29,
+      "nifty50_dd": -8.55
+    },
+    {
+      "date": "2026-08-20",
+      "portfolio": 91.06,
+      "nifty50": 93.78,
+      "portfolio_dd": -10.73,
+      "nifty50_dd": -7.96
+    },
+    {
+      "date": "2026-08-21",
+      "portfolio": 91.07,
+      "nifty50": 93.86,
+      "portfolio_dd": -10.72,
+      "nifty50_dd": -7.89
+    },
+    {
+      "date": "2026-08-24",
+      "portfolio": 91.01,
+      "nifty50": 93.73,
+      "portfolio_dd": -10.77,
+      "nifty50_dd": -8.01
+    },
+    {
+      "date": "2026-08-25",
+      "portfolio": 91.65,
+      "nifty50": 94.18,
+      "portfolio_dd": -10.15,
+      "nifty50_dd": -7.57
+    },
+    {
+      "date": "2026-08-26",
+      "portfolio": 91.32,
+      "nifty50": 93.68,
+      "portfolio_dd": -10.47,
+      "nifty50_dd": -8.06
+    },
+    {
+      "date": "2026-08-27",
+      "portfolio": 90.89,
+      "nifty50": 93.23,
+      "portfolio_dd": -10.89,
+      "nifty50_dd": -8.5
+    },
+    {
+      "date": "2026-08-28",
+      "portfolio": 91.2,
+      "nifty50": 93.56,
+      "portfolio_dd": -10.58,
+      "nifty50_dd": -8.18
+    },
+    {
+      "date": "2026-08-31",
+      "portfolio": 91.44,
+      "nifty50": 93.19,
+      "portfolio_dd": -10.35,
+      "nifty50_dd": -8.54
+    },
+    {
+      "date": "2026-09-01",
+      "portfolio": 91.19,
+      "nifty50": 93.1,
+      "portfolio_dd": -10.6,
+      "nifty50_dd": -8.63
+    },
+    {
+      "date": "2026-09-02",
+      "portfolio": 90.77,
+      "nifty50": 92.55,
+      "portfolio_dd": -11.01,
+      "nifty50_dd": -9.17
+    },
+    {
+      "date": "2026-09-03",
+      "portfolio": 90.51,
+      "nifty50": 92.39,
+      "portfolio_dd": -11.27,
+      "nifty50_dd": -9.32
+    },
+    {
+      "date": "2026-09-04",
+      "portfolio": 90.65,
+      "nifty50": 92.48,
+      "portfolio_dd": -11.13,
+      "nifty50_dd": -9.23
+    },
+    {
+      "date": "2026-09-07",
+      "portfolio": 90.04,
+      "nifty50": 92.03,
+      "portfolio_dd": -11.72,
+      "nifty50_dd": -9.68
+    },
+    {
+      "date": "2026-09-08",
+      "portfolio": 89.13,
+      "nifty50": 91.47,
+      "portfolio_dd": -12.61,
+      "nifty50_dd": -10.23
+    },
+    {
+      "date": "2026-09-09",
+      "portfolio": 87.89,
+      "nifty50": 90.68,
+      "portfolio_dd": -13.83,
+      "nifty50_dd": -11.0
+    },
+    {
+      "date": "2026-09-10",
+      "portfolio": 87.79,
+      "nifty50": 90.86,
+      "portfolio_dd": -13.93,
+      "nifty50_dd": -10.83
+    },
+    {
+      "date": "2026-09-11",
+      "portfolio": 87.54,
+      "nifty50": 90.55,
+      "portfolio_dd": -14.18,
+      "nifty50_dd": -11.13
+    },
+    {
+      "date": "2026-09-15",
+      "portfolio": 86.83,
+      "nifty50": 89.47,
+      "portfolio_dd": -14.88,
+      "nifty50_dd": -12.19
+    },
+    {
+      "date": "2026-09-16",
+      "portfolio": 87.13,
+      "nifty50": 89.85,
+      "portfolio_dd": -14.58,
+      "nifty50_dd": -11.82
+    },
+    {
+      "date": "2026-09-17",
+      "portfolio": 87.29,
+      "nifty50": 90.06,
+      "portfolio_dd": -14.42,
+      "nifty50_dd": -11.61
+    },
+    {
+      "date": "2026-09-18",
+      "portfolio": 87.3,
+      "nifty50": 90.35,
+      "portfolio_dd": -14.41,
+      "nifty50_dd": -11.33
+    },
+    {
+      "date": "2026-09-21",
+      "portfolio": 87.62,
+      "nifty50": 90.61,
+      "portfolio_dd": -14.1,
+      "nifty50_dd": -11.07
+    },
+    {
+      "date": "2026-09-22",
+      "portfolio": 87.11,
+      "nifty50": 90.28,
+      "portfolio_dd": -14.6,
+      "nifty50_dd": -11.39
+    },
+    {
+      "date": "2026-09-23",
+      "portfolio": 87.66,
+      "nifty50": 90.74,
+      "portfolio_dd": -14.06,
+      "nifty50_dd": -10.95
+    },
+    {
+      "date": "2026-09-24",
+      "portfolio": 86.15,
+      "nifty50": 89.25,
+      "portfolio_dd": -15.54,
+      "nifty50_dd": -12.4
+    },
+    {
+      "date": "2026-09-25",
+      "portfolio": 86.35,
+      "nifty50": 89.55,
+      "portfolio_dd": -15.34,
+      "nifty50_dd": -12.11
+    },
+    {
+      "date": "2026-09-28",
+      "portfolio": 85.05,
+      "nifty50": 88.16,
+      "portfolio_dd": -16.62,
+      "nifty50_dd": -13.48
+    },
+    {
+      "date": "2026-09-29",
+      "portfolio": 84.64,
+      "nifty50": 87.91,
+      "portfolio_dd": -17.02,
+      "nifty50_dd": -13.72
+    },
+    {
+      "date": "2026-09-30",
+      "portfolio": 84.53,
+      "nifty50": 87.54,
+      "portfolio_dd": -17.12,
+      "nifty50_dd": -14.08
+    },
+    {
+      "date": "2026-10-01",
+      "portfolio": 84.09,
+      "nifty50": 86.77,
+      "portfolio_dd": -17.56,
+      "nifty50_dd": -14.84
+    },
+    {
+      "date": "2026-10-05",
+      "portfolio": 84.64,
+      "nifty50": 87.29,
+      "portfolio_dd": -17.02,
+      "nifty50_dd": -14.33
+    },
+    {
+      "date": "2026-10-06",
+      "portfolio": 85.19,
+      "nifty50": 88.14,
+      "portfolio_dd": -16.48,
+      "nifty50_dd": -13.49
+    },
+    {
+      "date": "2026-10-07",
+      "portfolio": 84.47,
+      "nifty50": 87.47,
+      "portfolio_dd": -17.18,
+      "nifty50_dd": -14.15
+    },
+    {
+      "date": "2026-10-08",
+      "portfolio": 83.13,
+      "nifty50": 86.04,
+      "portfolio_dd": -18.5,
+      "nifty50_dd": -15.56
+    },
+    {
+      "date": "2026-10-09",
+      "portfolio": 84.07,
+      "nifty50": 87.15,
+      "portfolio_dd": -17.58,
+      "nifty50_dd": -14.46
+    },
+    {
+      "date": "2026-10-12",
+      "portfolio": 83.36,
+      "nifty50": 86.55,
+      "portfolio_dd": -18.27,
+      "nifty50_dd": -15.06
+    },
+    {
+      "date": "2026-10-13",
+      "portfolio": 85.04,
+      "nifty50": 87.93,
+      "portfolio_dd": -16.63,
+      "nifty50_dd": -13.7
+    },
+    {
+      "date": "2026-10-14",
+      "portfolio": 84.86,
+      "nifty50": 87.55,
+      "portfolio_dd": -16.8,
+      "nifty50_dd": -14.08
+    },
+    {
+      "date": "2026-10-15",
+      "portfolio": 86.56,
+      "nifty50": 89.0,
+      "portfolio_dd": -15.14,
+      "nifty50_dd": -12.65
+    },
+    {
+      "date": "2026-10-16",
+      "portfolio": 87.48,
+      "nifty50": 89.58,
+      "portfolio_dd": -14.23,
+      "nifty50_dd": -12.09
+    },
+    {
+      "date": "2026-10-19",
+      "portfolio": 86.38,
+      "nifty50": 88.58,
+      "portfolio_dd": -15.31,
+      "nifty50_dd": -13.06
+    },
+    {
+      "date": "2026-10-21",
+      "portfolio": 86.42,
+      "nifty50": 88.28,
+      "portfolio_dd": -15.28,
+      "nifty50_dd": -13.36
+    },
+    {
+      "date": "2026-10-22",
+      "portfolio": 86.15,
+      "nifty50": 87.8,
+      "portfolio_dd": -15.54,
+      "nifty50_dd": -13.83
+    },
+    {
+      "date": "2026-10-23",
+      "portfolio": 85.72,
+      "nifty50": 87.46,
+      "portfolio_dd": -15.96,
+      "nifty50_dd": -14.16
+    },
+    {
+      "date": "2026-10-26",
+      "portfolio": 85.96,
+      "nifty50": 88.06,
+      "portfolio_dd": -15.73,
+      "nifty50_dd": -13.58
+    },
+    {
+      "date": "2026-10-27",
+      "portfolio": 85.69,
+      "nifty50": 88.04,
+      "portfolio_dd": -15.99,
+      "nifty50_dd": -13.59
+    },
+    {
+      "date": "2026-10-28",
+      "portfolio": 84.98,
+      "nifty50": 87.85,
+      "portfolio_dd": -16.69,
+      "nifty50_dd": -13.79
+    },
+    {
+      "date": "2026-10-29",
+      "portfolio": 85.74,
+      "nifty50": 88.77,
+      "portfolio_dd": -15.94,
+      "nifty50_dd": -12.88
+    },
+    {
+      "date": "2026-10-30",
+      "portfolio": 86.19,
+      "nifty50": 89.22,
+      "portfolio_dd": -15.5,
+      "nifty50_dd": -12.44
+    },
+    {
+      "date": "2026-11-02",
+      "portfolio": 87.76,
+      "nifty50": 90.72,
+      "portfolio_dd": -13.96,
+      "nifty50_dd": -10.97
+    },
+    {
+      "date": "2026-11-03",
+      "portfolio": 89.17,
+      "nifty50": 92.15,
+      "portfolio_dd": -12.58,
+      "nifty50_dd": -9.56
+    },
+    {
+      "date": "2026-11-04",
+      "portfolio": 89.77,
+      "nifty50": 92.73,
+      "portfolio_dd": -11.99,
+      "nifty50_dd": -8.99
+    },
+    {
+      "date": "2026-11-05",
+      "portfolio": 93.17,
+      "nifty50": 94.96,
+      "portfolio_dd": -8.66,
+      "nifty50_dd": -6.81
+    },
+    {
+      "date": "2026-11-06",
+      "portfolio": 94.79,
+      "nifty50": 96.87,
+      "portfolio_dd": -7.07,
+      "nifty50_dd": -4.93
+    },
+    {
+      "date": "2026-11-09",
+      "portfolio": 94.89,
+      "nifty50": 96.92,
+      "portfolio_dd": -6.97,
+      "nifty50_dd": -4.88
+    },
+    {
+      "date": "2026-11-11",
+      "portfolio": 95.17,
+      "nifty50": 97.74,
+      "portfolio_dd": -6.69,
+      "nifty50_dd": -4.08
+    },
+    {
+      "date": "2026-11-12",
+      "portfolio": 95.36,
+      "nifty50": 97.91,
+      "portfolio_dd": -6.51,
+      "nifty50_dd": -3.91
+    },
+    {
+      "date": "2026-11-13",
+      "portfolio": 94.62,
+      "nifty50": 97.31,
+      "portfolio_dd": -7.24,
+      "nifty50_dd": -4.5
+    },
+    {
+      "date": "2026-11-16",
+      "portfolio": 94.87,
+      "nifty50": 97.88,
+      "portfolio_dd": -6.99,
+      "nifty50_dd": -3.94
+    },
+    {
+      "date": "2026-11-17",
+      "portfolio": 94.88,
+      "nifty50": 98.25,
+      "portfolio_dd": -6.98,
+      "nifty50_dd": -3.57
+    },
+    {
+      "date": "2026-11-18",
+      "portfolio": 94.37,
+      "nifty50": 97.63,
+      "portfolio_dd": -7.48,
+      "nifty50_dd": -4.18
+    },
+    {
+      "date": "2026-11-19",
+      "portfolio": 95.03,
+      "nifty50": 98.74,
+      "portfolio_dd": -6.84,
+      "nifty50_dd": -3.09
+    },
+    {
+      "date": "2026-11-20",
+      "portfolio": 96.07,
+      "nifty50": 99.85,
+      "portfolio_dd": -5.81,
+      "nifty50_dd": -2.01
+    },
+    {
+      "date": "2026-11-23",
+      "portfolio": 94.53,
+      "nifty50": 98.1,
+      "portfolio_dd": -7.33,
+      "nifty50_dd": -3.72
+    },
+    {
+      "date": "2026-11-25",
+      "portfolio": 96.87,
+      "nifty50": 99.92,
+      "portfolio_dd": -5.03,
+      "nifty50_dd": -1.93
+    },
+    {
+      "date": "2026-11-26",
+      "portfolio": 97.14,
+      "nifty50": 100.17,
+      "portfolio_dd": -4.76,
+      "nifty50_dd": -1.69
+    },
+    {
+      "date": "2026-11-27",
+      "portfolio": 95.91,
+      "nifty50": 99.1,
+      "portfolio_dd": -5.97,
+      "nifty50_dd": -2.74
+    },
+    {
+      "date": "2026-11-30",
+      "portfolio": 98.04,
+      "nifty50": 101.2,
+      "portfolio_dd": -3.88,
+      "nifty50_dd": -0.68
+    },
+    {
+      "date": "2026-12-01",
+      "portfolio": 96.77,
+      "nifty50": 100.21,
+      "portfolio_dd": -5.12,
+      "nifty50_dd": -1.65
+    },
+    {
+      "date": "2026-12-02",
+      "portfolio": 95.69,
+      "nifty50": 99.34,
+      "portfolio_dd": -6.18,
+      "nifty50_dd": -2.5
+    },
+    {
+      "date": "2026-12-03",
+      "portfolio": 95.39,
+      "nifty50": 99.26,
+      "portfolio_dd": -6.48,
+      "nifty50_dd": -2.58
+    },
+    {
+      "date": "2026-12-04",
+      "portfolio": 95.57,
+      "nifty50": 99.46,
+      "portfolio_dd": -6.3,
+      "nifty50_dd": -2.39
+    },
+    {
+      "date": "2026-12-07",
+      "portfolio": 96.86,
+      "nifty50": 100.32,
+      "portfolio_dd": -5.04,
+      "nifty50_dd": -1.55
+    },
+    {
+      "date": "2026-12-08",
+      "portfolio": 97.17,
+      "nifty50": 100.37,
+      "portfolio_dd": -4.74,
+      "nifty50_dd": -1.49
+    },
+    {
+      "date": "2026-12-09",
+      "portfolio": 97.4,
+      "nifty50": 100.48,
+      "portfolio_dd": -4.51,
+      "nifty50_dd": -1.39
+    }
+  ],
+  "correlation": {
+    "avg_pairwise_correlation": 0.3,
+    "high_risk_pairs": [
+      {
+        "stock_a": "BPCL",
+        "stock_b": "IOC",
+        "correlation": 0.86,
+        "combined_weight_pct": 11.72
+      },
+      {
+        "stock_a": "INFY",
+        "stock_b": "TCS",
+        "correlation": 0.79,
+        "combined_weight_pct": 16.2
+      },
+      {
+        "stock_a": "ASHOKLEY",
+        "stock_b": "BAJFINANCE",
+        "correlation": 0.64,
+        "combined_weight_pct": 16.37
+      },
+      {
+        "stock_a": "ASHOKLEY",
+        "stock_b": "BPCL",
+        "correlation": 0.56,
+        "combined_weight_pct": 12.46
+      },
+      {
+        "stock_a": "ASHOKLEY",
+        "stock_b": "IOC",
+        "correlation": 0.56,
+        "combined_weight_pct": 11.77
+      },
+      {
+        "stock_a": "HDFCBANK",
+        "stock_b": "ICICIBANK",
+        "correlation": 0.55,
+        "combined_weight_pct": 24.48
+      },
+      {
+        "stock_a": "ASHOKLEY",
+        "stock_b": "HDFCBANK",
+        "correlation": 0.53,
+        "combined_weight_pct": 15.29
+      },
+      {
+        "stock_a": "ASHOKLEY",
+        "stock_b": "ICICIBANK",
+        "correlation": 0.53,
+        "combined_weight_pct": 21.7
+      },
+      {
+        "stock_a": "BAJFINANCE",
+        "stock_b": "HDFCBANK",
+        "correlation": 0.52,
+        "combined_weight_pct": 19.15
+      },
+      {
+        "stock_a": "BAJFINANCE",
+        "stock_b": "ICICIBANK",
+        "correlation": 0.51,
+        "combined_weight_pct": 25.56
+      },
+      {
+        "stock_a": "ABFRL",
+        "stock_b": "IOC",
+        "correlation": 0.49,
+        "combined_weight_pct": 7.8
+      },
+      {
+        "stock_a": "BPCL",
+        "stock_b": "HDFCBANK",
+        "correlation": 0.48,
+        "combined_weight_pct": 15.24
+      }
+    ]
+  },
+  "scorecard": [
+    {
+      "symbol": "ICICIBANK",
+      "instrument": "ICICIBANK-EQ",
+      "sector": "Financial Services",
+      "weight_pct": 15.44,
+      "ltp": 1665.3,
+      "net_chg_pct": 46.08,
+      "net_pnl": 21012.0,
+      "sma50": 1480.04,
+      "sma200": 1374.52,
+      "trend_regime": "Strong Uptrend",
+      "rsi14": 58.4,
+      "ret_6m_pct": 31.71,
+      "rel_strength_6m": 20.0,
+      "beta": 1.04,
+      "ann_volatility_pct": 22.59,
+      "health_score": 92,
+      "quadrant": "Steady Compounders"
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "instrument": "BAJFINANCE-EQ",
+      "sector": "Financial Services",
+      "weight_pct": 10.12,
+      "ltp": 1090.9,
+      "net_chg_pct": 58.1,
+      "net_pnl": 16036.0,
+      "sma50": 1019.63,
+      "sma200": 986.43,
+      "trend_regime": "Strong Uptrend",
+      "rsi14": 49.4,
+      "ret_6m_pct": 23.76,
+      "rel_strength_6m": 12.05,
+      "beta": 1.52,
+      "ann_volatility_pct": 32.0,
+      "health_score": 84,
+      "quadrant": "Steady Compounders"
+    },
+    {
+      "symbol": "SUNPHARMA",
+      "instrument": "SUNPHARMA-EQ",
+      "sector": "Healthcare",
+      "weight_pct": 11.23,
+      "ltp": 1937.1,
+      "net_chg_pct": 25.79,
+      "net_pnl": 9927.5,
+      "sma50": 1830.15,
+      "sma200": 1833.05,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 58.6,
+      "ret_6m_pct": 9.17,
+      "rel_strength_6m": -2.54,
+      "beta": 0.5,
+      "ann_volatility_pct": 20.62,
+      "health_score": 72,
+      "quadrant": "Steady Compounders"
+    },
+    {
+      "symbol": "HDFCBANK",
+      "instrument": "HDFCBANK-EQ",
+      "sector": "Financial Services",
+      "weight_pct": 9.04,
+      "ltp": 866.5,
+      "net_chg_pct": -12.03,
+      "net_pnl": -5332.5,
+      "sma50": 765.99,
+      "sma200": 769.84,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 67.6,
+      "ret_6m_pct": 19.3,
+      "rel_strength_6m": 7.59,
+      "beta": 1.27,
+      "ann_volatility_pct": 24.19,
+      "health_score": 60,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "TCS",
+      "instrument": "TCS-EQ",
+      "sector": "Technology",
+      "weight_pct": 7.49,
+      "ltp": 2693.0,
+      "net_chg_pct": -28.76,
+      "net_pnl": -13044.0,
+      "sma50": 2397.29,
+      "sma200": 2328.46,
+      "trend_regime": "Strong Uptrend",
+      "rsi14": 70.3,
+      "ret_6m_pct": 26.55,
+      "rel_strength_6m": 14.84,
+      "beta": 0.78,
+      "ann_volatility_pct": 31.62,
+      "health_score": 59,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "RELIANCE",
+      "instrument": "RELIANCE-EQ",
+      "sector": "Energy",
+      "weight_pct": 10.75,
+      "ltp": 1324.9,
+      "net_chg_pct": -1.13,
+      "net_pnl": -528.5,
+      "sma50": 1270.28,
+      "sma200": 1315.72,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 38.9,
+      "ret_6m_pct": 4.39,
+      "rel_strength_6m": -7.32,
+      "beta": 0.94,
+      "ann_volatility_pct": 24.48,
+      "health_score": 56,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "IOC",
+      "instrument": "IOC-EQ",
+      "sector": "Energy",
+      "weight_pct": 5.52,
+      "ltp": 148.76,
+      "net_chg_pct": -5.85,
+      "net_pnl": -1478.4,
+      "sma50": 137.66,
+      "sma200": 141.76,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 58.1,
+      "ret_6m_pct": 8.66,
+      "rel_strength_6m": -3.05,
+      "beta": 1.12,
+      "ann_volatility_pct": 26.97,
+      "health_score": 55,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "ITC",
+      "instrument": "ITC-EQ",
+      "sector": "Consumer Defensive",
+      "weight_pct": 6.97,
+      "ltp": 300.5,
+      "net_chg_pct": -15.35,
+      "net_pnl": -5450.0,
+      "sma50": 279.01,
+      "sma200": 285.25,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 54.1,
+      "ret_6m_pct": 7.32,
+      "rel_strength_6m": -4.39,
+      "beta": 0.74,
+      "ann_volatility_pct": 23.69,
+      "health_score": 51,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "INFY",
+      "instrument": "INFY-EQ",
+      "sector": "Technology",
+      "weight_pct": 8.71,
+      "ltp": 1252.8,
+      "net_chg_pct": -17.58,
+      "net_pnl": -8016.0,
+      "sma50": 1107.84,
+      "sma200": 1126.23,
+      "trend_regime": "Uptrend Pullback",
+      "rsi14": 73.5,
+      "ret_6m_pct": 10.92,
+      "rel_strength_6m": -0.78,
+      "beta": 0.75,
+      "ann_volatility_pct": 32.71,
+      "health_score": 48,
+      "quadrant": "High-Risk Laggards"
+    },
+    {
+      "symbol": "ASHOKLEY",
+      "instrument": "ASHOKLEY-EQ",
+      "sector": "Industrials",
+      "weight_pct": 6.26,
+      "ltp": 149.92,
+      "net_chg_pct": 5.58,
+      "net_pnl": 1425.6,
+      "sma50": 153.17,
+      "sma200": 162.29,
+      "trend_regime": "Downtrend (<200 DMA)",
+      "rsi14": 33.3,
+      "ret_6m_pct": 4.89,
+      "rel_strength_6m": -6.82,
+      "beta": 1.83,
+      "ann_volatility_pct": 38.27,
+      "health_score": 36,
+      "quadrant": "High-Beta Leaders"
+    },
+    {
+      "symbol": "BPCL",
+      "instrument": "BPCL-EQ",
+      "sector": "Energy",
+      "weight_pct": 6.2,
+      "ltp": 297.15,
+      "net_chg_pct": -14.61,
+      "net_pnl": -4576.5,
+      "sma50": 299.08,
+      "sma200": 309.07,
+      "trend_regime": "Downtrend (<200 DMA)",
+      "rsi14": 43.1,
+      "ret_6m_pct": 2.78,
+      "rel_strength_6m": -8.92,
+      "beta": 1.36,
+      "ann_volatility_pct": 30.4,
+      "health_score": 33,
+      "quadrant": "Sluggish / Watch"
+    },
+    {
+      "symbol": "ABFRL",
+      "instrument": "ABFRL-EQ",
+      "sector": "Consumer Cyclical",
+      "weight_pct": 2.29,
+      "ltp": 37.93,
+      "net_chg_pct": -38.82,
+      "net_pnl": -6258.2,
+      "sma50": 41.07,
+      "sma200": 55.19,
+      "trend_regime": "Downtrend (<200 DMA)",
+      "rsi14": 58.0,
+      "ret_6m_pct": -37.25,
+      "rel_strength_6m": -48.96,
+      "beta": 1.36,
+      "ann_volatility_pct": 37.67,
+      "health_score": 11,
+      "quadrant": "High-Risk Laggards"
+    }
+  ]
+}

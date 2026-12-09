@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "mod_1",
+    "number": 1,
+    "title": "Personal Finance & Money Foundations",
+    "subtitle": "Inflation, compounding math, Indian asset classes, and capital protection before buying your first share.",
+    "chapters": [
+      {
+        "id": "m1_compounding",
+        "module_id": "mod_1",
+        "chapter_number": 1,
+        "title": "Inflation, Compounding & Time Value of Money",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Why money sitting idle loses purchasing power every year, and how compounding turns disciplined time-in-the-market into exponential wealth.",
+        "sections": [
+          {
+            "heading": "1. Nominal Return vs. Real Return",
+            "paragraphs": [
+              "If your bank fixed deposit pays 6.8% interest in a year where consumer inflation in India is 5.2%, your money grew nominally by 6.8%, but your real purchasing power grew by only ~1.5% before tax. Once 30% income tax is deducted on FD interest, the post-tax return is 4.76% — meaning you actually lost purchasing power.",
+              "Every investing decision begins with one question: does this asset beat inflation after taxes over my holding horizon?"
+            ]
+          },
+          {
+            "heading": "2. How Compounding Works (and the Rule of 72)",
+            "paragraphs": [
+              "Compounding happens when your returns start earning returns of their own. Over short periods (1–2 years), compounding looks boring. Over 10–20 years, the curve bends steeply upward because the interest earned in later years exceeds your entire original contribution.",
+              "The Rule of 72 gives a fast mental shortcut: divide 72 by your annual return rate to estimate how many years it takes to double your money."
+            ],
+            "bullets": [
+              "At 6% (typical post-tax FD): 72 / 6 = 12 years to double.",
+              "At 12% (long-term NIFTY 50 equity expectation): 72 / 12 = 6 years to double.",
+              "At 15% (disciplined equity compounding): 72 / 15 = 4.8 years to double."
+            ]
+          },
+          {
+            "heading": "3. Rupee Cost Averaging (SIPs)",
+            "paragraphs": [
+              "Instead of trying to guess market bottoms, Systematic Investment Plans (SIPs) invest a fixed rupee amount every month. When markets fall, your fixed rupees buy more units; when markets rise, you buy fewer units, automatically lowering your average entry price over cycles."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Compound Annual Growth Rate (CAGR) & Future Value",
+          "formula": "FV = P × (1 + r)^n   |   CAGR = (Ending Value / Beginning Value)^(1 / n) - 1",
+          "example": "₹5,00,000 invested at 13% CAGR for 15 years = 5,00,000 × (1.13)^15 = ₹31,27,134 (6.25x)."
+        },
+        "indian_example": "If two friends start investing ₹10,000/month into an index fund earning 12% CAGR: Aarav starts at age 25 and stops at 35 (investing ₹12 lakh total, then leaving it untouched until 55) — he finishes with ~₹3.5 crore. Kabir starts at 35 and invests ₹10,000/month for 20 straight years (₹24 lakh total) — he finishes with ~₹1.0 crore. Starting 10 years earlier with half the capital produced 3.5x the wealth.",
+        "common_trap": "Chasing 'get rich quick' 30% monthly promises in options or penny stocks. Losing 50% early in your compounding journey wipes out years of steady 12–14% growth.",
+        "key_takeaways": [
+          "Always measure investments by real post-tax return (Return minus Inflation minus Tax).",
+          "Use the Rule of 72 (72 / return %) to benchmark doubling speed.",
+          "Time in the market beats timing the market because compounding is back-loaded."
+        ],
+        "quiz": [
+          {
+            "question": "Using the Rule of 72, roughly how long does ₹1,00,000 take to double at 12% annual return?",
+            "options": ["4 years", "6 years", "12 years"],
+            "correct_index": 1,
+            "explanation": "72 divided by 12 equals 6 years."
+          },
+          {
+            "question": "If an FD yields 7% pre-tax, you are in the 30% tax slab, and inflation is 5.5%, what is your real post-tax return?",
+            "options": ["Positive ~1.5%", "Negative ~0.6% (losing purchasing power)", "Positive +7.0%"],
+            "correct_index": 1,
+            "explanation": "Post-tax yield is 7% × (1 - 0.30) = 4.9%, which is 0.6% below 5.5% inflation."
+          }
+        ]
+      },
+      {
+        "id": "m1_asset_classes",
+        "module_id": "mod_1",
+        "chapter_number": 2,
+        "title": "Indian Asset Classes: Debt, Gold, Equity & InvITs",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Understand the risk-return spectrum across Indian fixed income, Sovereign Gold Bonds, listed NSE equities, REITs, and InvITs.",
+        "sections": [
+          {
+            "heading": "1. Fixed Income (FDs, T-Bills, Debt Funds)",
+            "paragraphs": [
+              "Debt instruments are loans you give to banks, the Reserve Bank of India (RBI), or corporations in exchange for predictable interest. Indian 91-day Treasury Bills (~6.5%) serve as the 'risk-free' benchmark against which risky equity returns are judged.",
+              "Debt provides stability and emergency liquidity, not long-term wealth creation."
+            ]
+          },
+          {
+            "heading": "2. Equity (Shares & Equity Mutual Funds)",
+            "paragraphs": [
+              "Buying a share makes you a fractional owner of a business. When companies grow revenue and profits over years, share prices and dividends grow alongside. Historically, broad Indian equities (NIFTY 50) have delivered 11–14% CAGR over 10+ year periods, though with short-term drops of 15–35% along the way."
+            ]
+          },
+          {
+            "heading": "3. Gold, REITs & InvITs",
+            "paragraphs": [
+              "Gold acts as a currency-depreciation and crisis hedge rather than a cash-flowing business. Real Estate Investment Trusts (REITs like Embassy/Mindspace) and Infrastructure Investment Trusts (InvITs like PGINVIT) pool income-generating commercial properties or power transmission lines and distribute 90%+ of net distributable cash flows as regular payouts."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Equity Risk Premium",
+          "formula": "Equity Risk Premium = Expected Equity Return - Risk-Free Rate (India T-Bill ~6.5%)",
+          "example": "If NIFTY 50 returns 12.5% and T-Bills pay 6.5%, the extra 6.0% is your reward for tolerating equity volatility."
+        },
+        "indian_example": "Notice in an Indian portfolio how holding an InvIT like PGINVIT-IV behaves differently from a high-growth defense stock like PARAS: PGINVIT offers steady 8–10% cash-flow yield with low daily volatility, while PARAS carries sharp upside potential alongside steep drawdowns.",
+        "common_trap": "Treating high-yield corporate bonds or InvITs as 'guaranteed FDs'. Market-traded InvITs fluctuate in price when RBI interest rates move.",
+        "key_takeaways": [
+          "Match asset class to time horizon: <3 years belongs in Debt/Liquid funds; 5+ years belongs in Equity.",
+          "India's ~6.5% T-Bill yield is the baseline used in Sharpe Ratio calculations.",
+          "REITs and InvITs bridge debt and equity by paying regular cash yields."
+        ],
+        "quiz": [
+          {
+            "question": "Which asset class is most appropriate for money you definitely need in 12 months for tuition or a wedding?",
+            "options": ["Small-cap stocks", "Bank FD / Liquid Debt Fund / T-Bills", "NIFTY Futures"],
+            "correct_index": 1,
+            "explanation": "Short-term goals (<3 years) should never be exposed to equity drawdown risk."
+          },
+          {
+            "question": "What primarily distinguishes an InvIT (like PGINVIT) from a typical growth stock?",
+            "options": ["Zero price movement", "Mandatory distribution of 90%+ cash flows from operating infrastructure assets", "Guaranteed government principal"],
+            "correct_index": 1,
+            "explanation": "InvITs distribute most of their operating cash flow as regular payouts, acting as yield-oriented instruments."
+          }
+        ]
+      },
+      {
+        "id": "m1_risk_foundation",
+        "module_id": "mod_1",
+        "chapter_number": 3,
+        "title": "Financial Safety Net Before Buying Your First Stock",
+        "read_time_min": 4,
+        "level": "Beginner",
+        "summary": "Why an emergency fund and basic insurance prevent you from being forced to sell stocks at the worst market bottom.",
+        "sections": [
+          {
+            "heading": "1. The Forced-Selling Trap",
+            "paragraphs": [
+              "Most beginners do not lose money in stocks because they picked terrible companies — they lose because an unexpected medical bill or job pause forces them to liquidate their equity portfolio right during a -25% market crash.",
+              "A proper financial foundation buys you the emotional and financial staying power to hold through normal corrections."
+            ]
+          },
+          {
+            "heading": "2. The 3-Layer Prerequisite Checklist",
+            "paragraphs": [
+              "Before putting serious capital into stocks or F&O, verify these three layers are locked in:"
+            ],
+            "bullets": [
+              "Emergency Fund: 6 months of essential living expenses parked in a sweep-in FD or liquid mutual fund.",
+              "Health & Term Insurance: Standalone family health cover + pure term life insurance (never mix insurance with ULIP/endowment investment plans) if dependents rely on your income.",
+              "High-Interest Debt Cleared: Pay off credit cards (36–42% APR) and personal loans (12–18%) before chasing 12% stock returns."
+            ]
+          }
+        ],
+        "indian_example": "If your monthly expenses are ₹40,000, keep ₹2,40,000 in a liquid fund or sweep FD first. Only surplus money above that ₹2.4L buffer belongs in NSE equities.",
+        "common_trap": "Investing your emergency cash or borrowed credit-card/margin money into stocks. Leverage + emergency needs turns temporary dips into permanent losses.",
+        "key_takeaways": [
+          "Never invest money you might need within the next 3 years into stocks.",
+          "Clearing 15%+ debt gives an immediate, guaranteed risk-free return.",
+          "Liquidity buffer is what lets you buy calmly when markets dip."
+        ],
+        "quiz": [
+          {
+            "question": "Why should a beginner build a 6-month emergency fund before investing heavily in stocks?",
+            "options": [
+              "SEBI requires a bank certificate before opening a demat account",
+              "To avoid being forced to sell equity holdings during a market crash to cover urgent cash needs",
+              "Emergency funds earn higher returns than stocks"
+            ],
+            "correct_index": 1,
+            "explanation": "Holding cash reserves prevents forced liquidation during temporary market drawdowns."
+          },
+          {
+            "question": "Which debt should normally be paid off BEFORE investing in stocks?",
+            "options": ["36% APR credit card debt", "0% interest family loan", "None"],
+            "correct_index": 0,
+            "explanation": "Paying off 36% debt is equivalent to earning a guaranteed 36% risk-free return."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod_2",
+    "number": 2,
+    "title": "Stock Market & Equity Investing (NSE/BSE)",
+    "subtitle": "How Indian exchanges execute orders, reading financial statements, and valuing stocks without hype.",
+    "chapters": [
+      {
+        "id": "m2_market_mechanics",
+        "module_id": "mod_2",
+        "chapter_number": 4,
+        "title": "How NSE, Demat, Order Types & T+1 Settlement Work",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Demystify what actually happens between clicking Buy in your broker app and shares landing in your CDSL/NSDL demat account.",
+        "sections": [
+          {
+            "heading": "1. Exchanges, Brokers, and Depositories",
+            "paragraphs": [
+              "NSE (National Stock Exchange) and BSE (Bombay Stock Exchange) are regulated marketplaces that match buyers and sellers electronically. Your broker (Zerodha, Groww, Upstox, IIFL, Angel One) is merely the gateway sending your order to the exchange.",
+              "Your actual shares are safely stored electronically inside a government-regulated depository — CDSL or NSDL — in your Demat account, NOT inside the broker's balance sheet."
+            ]
+          },
+          {
+            "heading": "2. Order Types Every Beginner Must Know",
+            "paragraphs": [
+              "Using the wrong order type in an illiquid mid-cap can instantly cost you 1–3% in slippage."
+            ],
+            "bullets": [
+              "Market Order: Executes immediately at whatever best price sellers are offering right now. Dangerous in low-volume stocks.",
+              "Limit Order: Executes ONLY at your specified maximum buy price (or minimum sell price) or better. Use Limit Orders as your default habit.",
+              "Stop-Loss (SL / SL-M) Order: Dormant order that triggers automatically if price hits your protective exit level.",
+              "CNC (Delivery) vs MIS (Intraday): CNC buys shares into your Demat account; MIS squares off automatically before 3:20 PM."
+            ]
+          },
+          {
+            "heading": "3. Settlement (T+1) & Corporate Actions",
+            "paragraphs": [
+              "India operates on T+1 settlement: shares bought on Monday (T) settle into your Demat by Tuesday (T+1). Dividends, stock splits (e.g., 1 share of ₹1,000 splitting into 5 shares of ₹200), and bonus shares adjust share price proportionally on the Ex-Date — they do not create free money overnight."
+            ]
+          }
+        ],
+        "indian_example": "If you place a Market Order to buy 500 shares of a thinly traded stock where only 50 shares are offered at ₹100 and the next seller sits at ₹104, you fill at worse prices immediately. A Limit Order at ₹100.50 protects your entry price.",
+        "common_trap": "Confusing a 1:5 stock split or 1:1 bonus issue as a sudden '80% crash' on the Ex-Date, or buying right before dividend Ex-Date thinking dividends are free riskless cash (stock price drops by roughly the dividend amount on Ex-Date).",
+        "key_takeaways": [
+          "Shares reside safely in CDSL/NSDL Demat, independent of your broker.",
+          "Prefer Limit Orders over Market Orders to control entry price and avoid slippage.",
+          "Splits and bonuses change share count and face value proportionally without changing company value."
+        ],
+        "quiz": [
+          {
+            "question": "Where are your delivery equity shares actually held in India?",
+            "options": ["Inside your broker's bank account", "In your Demat account with CDSL or NSDL", "On your local computer"],
+            "correct_index": 1,
+            "explanation": "Depositories (CDSL and NSDL) hold dematerialized shares in your PAN-linked Demat account."
+          },
+          {
+            "question": "Which order type guarantees your maximum buy price will not be exceeded?",
+            "options": ["Market Order", "Limit Order", "After-Market Order"],
+            "correct_index": 1,
+            "explanation": "A Limit Order only fills at your specified limit price or lower."
+          }
+        ]
+      },
+      {
+        "id": "m2_financial_statements",
+        "module_id": "mod_2",
+        "chapter_number": 5,
+        "title": "Reading Financial Statements: P&L, Balance Sheet & Cash Flow",
+        "read_time_min": 7,
+        "level": "Beginner",
+        "summary": "Learn the three core financial statements every fundamental investor checks before trusting a stock tip.",
+        "sections": [
+          {
+            "heading": "1. Income Statement (Profit & Loss)",
+            "paragraphs": [
+              "Tracks business activity over a quarter or year: Revenue (Top Line) minus Operating Costs = EBITDA (Operating Profit). Subtract depreciation, interest, and taxes to get Net Profit (PAT — Bottom Line) and Earnings Per Share (EPS = PAT / Total Shares).",
+              "Watch Operating Profit Margin (OPM %): steadily rising or stable margins show pricing power."
+            ]
+          },
+          {
+            "heading": "2. Balance Sheet (Snapshot of Assets & Debt)",
+            "paragraphs": [
+              "Shows what the company owns (Assets: cash, factories, inventory, receivables) minus what it owes (Liabilities: short-term and long-term debt) = Shareholders' Equity (Net Worth).",
+              "A company with rising debt and flat cash reserves is far riskier during high interest-rate cycles than a cash-rich leader."
+            ]
+          },
+          {
+            "heading": "3. Cash Flow Statement (The Truth Detector)",
+            "paragraphs": [
+              "Accounting profits on the P&L can be inflated by aggressive credit sales (uncollected receivables). Cash Flow from Operations (CFO) shows actual cash entering the bank account. Free Cash Flow (FCF = CFO - Capital Expenditure) is the cash truly available for dividends, debt reduction, and expansion."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Cash Conversion Check",
+          "formula": "CFO / PAT Ratio >= 0.80   |   Free Cash Flow = Operating Cash Flow - CapEx",
+          "example": "If a company reports ₹1,000 Cr Net Profit but only ₹250 Cr Operating Cash Flow over 3 years, verify why cash is stuck in unpaid customer bills."
+        },
+        "indian_example": "Blue-chip IT and FMCG compounders like TCS and ITC consistently convert 90%+ of their Net Profit into Operating Cash Flow, allowing them to fund growth internally and pay steady dividends with almost zero debt.",
+        "common_trap": "Looking only at Revenue or Net Profit headlines while ignoring ballooning debt or negative Operating Cash Flow.",
+        "key_takeaways": [
+          "P&L measures profitability; Balance Sheet measures financial strength; Cash Flow verifies profit quality.",
+          "Consistent CFO >= 80% of Net Profit signals real, collectible earnings.",
+          "Avoid companies whose debt grows faster than operating cash flow."
+        ],
+        "quiz": [
+          {
+            "question": "Which financial statement best reveals whether reported profits are actually turning into real bank cash?",
+            "options": ["Cash Flow Statement (CFO)", "Shareholding Pattern", "Auditor Cover Page"],
+            "correct_index": 0,
+            "explanation": "Cash Flow from Operations tracks real cash inflows vs. non-cash accrual accounting profits."
+          },
+          {
+            "question": "What does OPM (Operating Profit Margin) measure?",
+            "options": ["Dividend yield", "Core business profitability before interest and taxes as a % of revenue", "Share price volatility"],
+            "correct_index": 1,
+            "explanation": "OPM = Operating Profit / Revenue, measuring core operational efficiency and pricing power."
+          }
+        ]
+      },
+      {
+        "id": "m2_valuation_ratios",
+        "module_id": "mod_2",
+        "chapter_number": 6,
+        "title": "Valuation Ratios: P/E, P/B, ROE, ROCE & PEG",
+        "read_time_min": 6,
+        "level": "Intermediate",
+        "summary": "Separate great companies from overpriced stocks using India's most practical fundamental valuation multiples.",
+        "sections": [
+          {
+            "heading": "1. P/E, PEG & P/B Ratios",
+            "paragraphs": [
+              "Price-to-Earnings (P/E = Share Price / EPS) shows how many years of current profits you are paying for. A 'low P/E' stock is not automatically cheap if profits are shrinking (value trap), and a 40x P/E compounder growing earnings at 25% may be reasonable.",
+              "PEG Ratio (P/E divided by Annual EPS Growth %) adjusts valuation for growth: PEG around or below 1.0–1.5 is generally attractive. For banks and NBFCs, use Price-to-Book (P/B) instead of P/E because their raw material is capital/loans."
+            ]
+          },
+          {
+            "heading": "2. Quality Ratios: ROE & ROCE",
+            "paragraphs": [
+              "Return on Equity (ROE = Net Profit / Shareholders' Equity) and Return on Capital Employed (ROCE = EBIT / Capital Employed) measure how efficiently management compounds capital.",
+              "Sustained ROE/ROCE above 15–18% combined with low Debt-to-Equity (<0.5 for non-financials) is the hallmark of durable compounders."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Core Valuation Equations",
+          "formula": "P/E = Price / EPS   |   PEG = (P/E) / EPS Growth %   |   ROE = Net Profit / Equity",
+          "example": "A stock at P/E 24 growing EPS at 20%/yr has PEG = 24 / 20 = 1.2 (reasonable growth-adjusted price)."
+        },
+        "indian_example": "In Indian banking, HDFC Bank or Kotak Bank are evaluated using Price-to-Book (P/B) alongside Return on Assets (ROA) and Net NPA %, whereas a consumer brand like Nestle India or Divi's Labs is evaluated using P/E, ROCE, and EBITDA growth.",
+        "common_trap": "Buying a PSU or cyclical commodity stock at a seemingly tiny 'P/E of 5' right at the peak of a commodity cycle — when earnings normalize downward next year, that 5x P/E suddenly becomes 25x while the stock halves.",
+        "key_takeaways": [
+          "Compare P/E and P/B only against peers in the same sector and the stock's own 5-year median.",
+          "Use P/B and Asset Quality for Banks/NBFCs; use P/E, EV/EBITDA, and ROCE for manufacturing/IT/consumer firms.",
+          "High ROCE (>15%) + low Debt + reasonable PEG beats 'cheap P/E' value traps."
+        ],
+        "quiz": [
+          {
+            "question": "Which valuation metric is standard for valuing Banks and NBFCs?",
+            "options": ["EV / Tonne", "Price-to-Book (P/B) alongside ROE/ROA", "Inventory Turnover"],
+            "correct_index": 1,
+            "explanation": "Financial institutions' balance sheets are mark-to-market capital pools, making P/B and ROA standard."
+          },
+          {
+            "question": "Why can a cyclical metal or oil stock look cheapest on P/E right before it falls?",
+            "options": [
+              "Peak-cycle earnings temporarily inflate EPS, making trailing P/E look artificially low",
+              "Cyclical stocks do not trade on NSE",
+              "High P/E always crashes immediately"
+            ],
+            "correct_index": 0,
+            "explanation": "When commodity margins revert from cycle peaks, EPS drops and trailing P/E expands sharply."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod_3",
+    "number": 3,
+    "title": "Technical Analysis & Market Structure",
+    "subtitle": "Reading price charts, moving averages, momentum indicators, and Indian market volatility regimes.",
+    "chapters": [
+      {
+        "id": "m3_price_action",
+        "module_id": "mod_3",
+        "chapter_number": 7,
+        "title": "Candlesticks, Support/Resistance & Volume Confirmation",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Read what buyers and sellers are actually doing on a price chart without drowning in 20 noisy indicators.",
+        "sections": [
+          {
+            "heading": "1. Anatomy of a Candlestick",
+            "paragraphs": [
+              "Each daily candle packs four prices: Open, High, Low, Close (OHLC). A green candle means Close > Open (buyers pushed price up during the session); a red candle means Close < Open (sellers dominated). Long lower wicks show buyers stepped in aggressively at lower prices."
+            ]
+          },
+          {
+            "heading": "2. Support, Resistance & Volume",
+            "paragraphs": [
+              "Support is a price zone where demand repeatedly absorbs selling pressure. Resistance is a ceiling where supply repeatedly stalls rallies. When price breaks cleanly above a multi-month resistance on 2x+ average daily volume, institutional accumulation is often underway.",
+              "Breakouts on weak volume frequently fail and trap late buyers (false breakout)."
+            ]
+          }
+        ],
+        "indian_example": "When a mid-cap stock trades sideways between ₹400 (support) and ₹460 (resistance) for 4 months, then closes above ₹465 with 3x normal NSE volume, that ₹460 zone often flips from old resistance into new support.",
+        "common_trap": "Chasing a stock that is already extended 20% above support in 3 days just because of social media hype.",
+        "key_takeaways": [
+          "Price and Volume are primary; indicators are derived secondary math.",
+          "Look for breakouts backed by expanding daily volume.",
+          "Once broken cleanly, strong resistance levels often act as future support."
+        ],
+        "quiz": [
+          {
+            "question": "What confirms that a breakout above multi-month resistance has strong institutional participation?",
+            "options": ["Tiny holiday volume", "Price closing decisively above resistance on significantly above-average volume", "A long upper wick closing back below resistance"],
+            "correct_index": 1,
+            "explanation": "Expanding volume confirms real buying conviction behind the breakout."
+          },
+          {
+            "question": "What does a long lower shadow (wick) on a daily candle at a key support zone indicate?",
+            "options": ["Buyers stepped in to absorb lower prices before the close", "Trading was halted", "Dividends were cancelled"],
+            "correct_index": 0,
+            "explanation": "A long lower wick shows sellers pushed price down intraday, but buyers rejected the lows by market close."
+          }
+        ]
+      },
+      {
+        "id": "m3_indicators",
+        "module_id": "mod_3",
+        "chapter_number": 8,
+        "title": "50-DMA, 200-DMA, RSI(14) & Relative Strength",
+        "read_time_min": 6,
+        "level": "Beginner",
+        "summary": "Use the exact trend and momentum tools built into this app's Scorecard and Stock Explorer.",
+        "sections": [
+          {
+            "heading": "1. Moving Averages: 50-DMA & 200-DMA",
+            "paragraphs": [
+              "The 50-Day Moving Average smooths medium-term price trend; the 200-DMA marks the long-term institutional dividing line between bull and bear regimes.",
+              "A stock trading above both averages with 50-DMA > 200-DMA ('Golden Cross' structure) is in a confirmed uptrend. A stock stuck below both moving averages ('Downtrend <200-DMA' in your Quant Scorecard) faces trapped overhead sellers on every bounce."
+            ]
+          },
+          {
+            "heading": "2. RSI(14) & Relative Strength vs. NIFTY 50",
+            "paragraphs": [
+              "RSI(14) measures speed of recent price gains vs losses from 0 to 100. Above 70 suggests stretched short-term momentum; below 30 suggests oversold washouts. Never use RSI alone — strong leaders stay overbought, and broken stocks stay oversold.",
+              "Relative Strength vs NIFTY 50 compares a stock's 6-month return minus NIFTY 50's 6-month return. Market leaders outperform NIFTY 50 even during index pauses."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "6-Month Relative Strength",
+          "formula": "Rel Strength 6M = Stock 6M Return % - NIFTY 50 6M Return %",
+          "example": "If DIVISLAB rose +34% in 6 months while NIFTY 50 rose +6%, Relative Strength = +28% (clear leadership)."
+        },
+        "indian_example": "In this app's Multi-Factor Scorecard, stocks like DIVISLAB and KOTAKBANK score 90+ because they sit above rising 50/200-DMAs with positive 6M Relative Strength, whereas laggards below their 200-DMA score under 25.",
+        "common_trap": "Buying an RSI 25 stock that is also 30% below its 200-DMA expecting an instant bounce — cheap downtrends often keep falling.",
+        "key_takeaways": [
+          "200-DMA acts as a quick filter separating healthy uptrends from broken charts.",
+          "Relative Strength vs NIFTY 50 spots true institutional leaders.",
+          "Use RSI(14) to avoid chasing vertical spikes (>75), not to blindly catch falling knives."
+        ],
+        "quiz": [
+          {
+            "question": "What does '50-DMA > 200-DMA' with price above both indicate?",
+            "options": ["Confirmed medium- and long-term uptrend", "Imminent delisting", "Bear market crash"],
+            "correct_index": 0,
+            "explanation": "Both medium and long-term trends are aligned upward."
+          },
+          {
+            "question": "If a stock returned +18% over 6 months while NIFTY 50 returned +22%, what is its 6M Relative Strength?",
+            "options": ["+40%", "-4% (lagging the benchmark)", "+18%"],
+            "correct_index": 1,
+            "explanation": "+18% minus +22% equals -4% relative underperformance against NIFTY 50."
+          }
+        ]
+      },
+      {
+        "id": "m3_market_regimes",
+        "module_id": "mod_3",
+        "chapter_number": 9,
+        "title": "Reading NIFTY 50, Sector Rotation & India VIX",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Zoom out from individual tickers to understand broad Indian market breadth, sector leadership, and volatility cycles.",
+        "sections": [
+          {
+            "heading": "1. Benchmark Context & Sector Cycles",
+            "paragraphs": [
+              "Roughly 60–70% of a stock's medium-term direction comes from the broad market and its sector, and only 30–40% from company-specific news. Watching NIFTY 50, Bank NIFTY (largest weight in Indian indices), and NIFTY IT tells you where institutional flows are rotating."
+            ]
+          },
+          {
+            "heading": "2. Decoding India VIX",
+            "paragraphs": [
+              "India VIX measures expected annualized volatility over the next 30 days priced into NIFTY options. Below 14–15 signals calm markets; 15–20 signals normal-to-choppy markets; above 20 signals heightened fear (budgets, elections, global shocks). You can approximate expected 1-month market range by dividing VIX by sqrt(12) (~3.46)."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Expected Monthly Index Range from India VIX",
+          "formula": "Approx 1-Month Move (1 Std Dev) = India VIX / 3.46",
+          "example": "If India VIX = 17.3, NIFTY 50 options imply roughly ±5% movement over the next 30 days."
+        },
+        "indian_example": "When Bank NIFTY breaks down sharply while NIFTY IT holds green, capital is rotating defensively into USD-earning IT exporters. Checking Market Pulse prevents misreading a sector rotation day as a whole-portfolio failure.",
+        "common_trap": "Ignoring India VIX when sizing trades — taking full aggressive position sizes right before major policy or election events when VIX spikes above 22.",
+        "key_takeaways": [
+          "Track broad indices before judging single-day moves in your holdings.",
+          "India VIX < 15 = calm regime; > 20 = high volatility where smaller sizing protects capital.",
+          "Sector rotation explains why strong companies occasionally pause together."
+        ],
+        "quiz": [
+          {
+            "question": "If India VIX jumps from 12 to 24, what happens to expected daily market swings?",
+            "options": ["Swings roughly double in magnitude", "Markets become completely flat", "Trading hours shorten"],
+            "correct_index": 0,
+            "explanation": "Doubling implied volatility (VIX) doubles expected standard deviation of market returns."
+          },
+          {
+            "question": "Which sector index carries the heaviest weight inside NIFTY 50?",
+            "options": ["NIFTY Media", "Financial Services / Bank NIFTY", "NIFTY Realty"],
+            "correct_index": 1,
+            "explanation": "Banks and financial services form the largest single sector weight in NIFTY 50."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod_4",
+    "number": 4,
+    "title": "Derivatives — Futures & Options (F&O) Masterclass",
+    "subtitle": "Complete guide to how Futures, Margin, MTM, Options, Option Chains, and the Greeks actually work on NSE.",
+    "chapters": [
+      {
+        "id": "m4_futures_basics",
+        "module_id": "mod_4",
+        "chapter_number": 10,
+        "title": "Futures Contracts: Spot vs Futures, Lot Size, Margin & Open Interest",
+        "read_time_min": 7,
+        "level": "Intermediate",
+        "summary": "Understand what a Futures contract is, why NSE requires fixed lot sizes, and how daily Mark-to-Market (MTM) works.",
+        "sections": [
+          {
+            "heading": "1. What Is a Futures Contract?",
+            "paragraphs": [
+              "A Futures contract is a legally binding agreement to buy or sell a standardized quantity (Lot Size) of an underlying asset (like NIFTY 50 or Reliance) at an agreed price on a fixed future Expiry Date (monthly last Thursday/expiry day on NSE).",
+              "Unlike equity delivery where you pay 100% of the share value upfront, Futures require only ~15–25% upfront Margin (SPAN + Exposure Margin). Because you control ₹100 of stock with ₹20 of cash, Futures carry roughly 4x–5x built-in leverage."
+            ]
+          },
+          {
+            "heading": "2. Spot Price, Basis, Cost of Carry & Expiry",
+            "paragraphs": [
+              "Futures usually trade slightly higher than the Cash/Spot price (a 'Premium') because of interest cost over the remaining days to expiry — called Cost of Carry. On expiry day, Futures price converges cleanly to Spot price. If Futures trade below Spot ('Discount'), heavy shorting or upcoming dividend adjustments may be priced in."
+            ]
+          },
+          {
+            "heading": "3. Daily Mark-to-Market (MTM) & Open Interest (OI)",
+            "paragraphs": [
+              "Futures profits and losses are settled in cash every single evening at market close (MTM). If your position drops, cash is debited immediately from your margin balance; if margin falls short, your broker issues a Margin Call or squares off your position.",
+              "Open Interest (OI) counts total active, unclosed contracts. Price UP + OI UP = strong fresh long buildup; Price DOWN + OI UP = aggressive short buildup."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Futures Contract Value & Effective Leverage",
+          "formula": "Contract Value = Futures Price × Lot Size   |   Leverage = Contract Value / Margin Blocked",
+          "example": "1 Lot of RELIANCE Futures (Lot Size 500) at ₹1,340 = ₹6,70,000 contract exposure. With ₹1,34,000 margin blocked, leverage = 5.0x."
+        },
+        "indian_example": "Suppose you buy 1 Lot of NIFTY Futures (say Lot Size 75) at 25,900 -> Contract exposure is ₹19,42,500, and broker blocks ~₹1.95L margin (~10x effective leverage, or ~5x on stock futures). Every 100-point move in NIFTY equals ₹7,500 profit or loss — a mere 1.5% NIFTY drop wipes out ₹29,137 (15% of your margin cash in one day).",
+        "common_trap": "Looking only at the 'Margin Required' in your broker app (e.g., ₹1.5L) and forgetting your REAL risk exposure is the full ₹7L–₹19L Contract Value!",
+        "key_takeaways": [
+          "Futures are leveraged linear obligations settled daily via cash MTM.",
+          "Always size Futures based on full Contract Value (Price × Lot Size), never just margin required.",
+          "All NSE stock futures are physically settled on expiry if held through expiry week (requiring full cash/shares!)."
+        ],
+        "quiz": [
+          {
+            "question": "You buy 1 lot of a Stock Future (Lot Size 500) at ₹1,000 using ₹1,00,000 margin. If the stock drops 10% to ₹900, what is your loss?",
+            "options": ["₹10,000 (10% of margin)", "₹50,000 (50% of your margin cash!)", "₹5,000"],
+            "correct_index": 1,
+            "explanation": "Contract value is ₹5,00,000. A 10% drop on ₹5,00,000 equals ₹50,000 loss — 50% of your ₹1,00,000 margin."
+          },
+          {
+            "question": "In Futures analysis, what does Rising Price + Rising Open Interest usually suggest?",
+            "options": ["Fresh long positions being built with conviction", "Contract expiration", "Zero liquidity"],
+            "correct_index": 0,
+            "explanation": "Increasing price alongside rising OI indicates new buyers initiating fresh long contracts."
+          }
+        ]
+      },
+      {
+        "id": "m4_futures_risk",
+        "module_id": "mod_4",
+        "chapter_number": 11,
+        "title": "Futures Leverage vs. Portfolio Hedging (How Institutions Use Futures)",
+        "read_time_min": 6,
+        "level": "Intermediate",
+        "summary": "See why retail traders blow up with speculative leverage while institutions use Futures calmly to hedge portfolio risk.",
+        "sections": [
+          {
+            "heading": "1. Why Speculative Leverage Destroys Beginners",
+            "paragraphs": [
+              "Suppose a stock has 30% annualized volatility — it routinely swings 5–8% in a bad week. In Cash Equity, an 8% dip is uncomfortable but survivable. With 5x Futures leverage, an 8% drop equals a -40% margin loss, triggering panic or forced broker square-off right before a rebound."
+            ]
+          },
+          {
+            "heading": "2. Portfolio Hedging With NIFTY Futures",
+            "paragraphs": [
+              "Institutions rarely use Futures to gamble; they use them as insurance. Suppose you hold a ₹20,00,000 long-term equity portfolio with Beta 0.95 and do not want to sell shares (and trigger STCG/LTCG taxes) ahead of a risky Union Budget or global event.",
+              "By shorting ~₹19,00,000 worth of NIFTY Futures (Portfolio Value × Beta), losses in your stocks during a broad market drop are largely offset by gains on your short NIFTY Futures position."
+            ]
+          },
+          {
+            "heading": "3. Physical Settlement Trap in Stock Futures",
+            "paragraphs": [
+              "SEBI mandates physical delivery for all NSE Stock Futures held to expiry. If you forget to roll or close 1 lot of long Stock Futures worth ₹8 lakh on expiry Thursday, you are legally obligated to bring the remaining ₹6.5 lakh cash to take share delivery — or pay steep broker penalty interest."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Beta-Adjusted Portfolio Hedge Value",
+          "formula": "Hedge Value = Portfolio Value × Portfolio Beta",
+          "example": "₹16,00,000 portfolio × 0.93 Beta = ₹14,88,000 notional short NIFTY exposure for a full market-neutral hedge."
+        },
+        "indian_example": "Instead of panicking and selling 52 holdings when India VIX jumps ahead of a major event, hedging reduces Portfolio Beta temporarily while keeping long-term LTCG holding periods intact.",
+        "common_trap": "Holding Stock Futures into expiry week without checking physical delivery margin hikes (brokers raise margin to 40–100% during expiry week).",
+        "key_takeaways": [
+          "Never use Futures leverage unless you have strict stop-losses and spare cash buffer for MTM.",
+          "Hedging offsets temporary broad-market risk without triggering capital gains taxes on core holdings.",
+          "Roll or exit Stock Futures days before expiry to avoid physical delivery margin spikes."
+        ],
+        "quiz": [
+          {
+            "question": "Why do mutual funds or large investors sometimes short NIFTY Futures against an equity portfolio?",
+            "options": [
+              "To hedge temporary downside market risk without selling underlying stocks",
+              "To pay extra STT tax",
+              "Because stocks cannot be sold on NSE"
+            ],
+            "correct_index": 0,
+            "explanation": "Shorting index futures offsets broad market declines while preserving core equity positions."
+          },
+          {
+            "question": "What happens if you hold an NSE Stock Future position all the way to expiry settlement?",
+            "options": [
+              "It converts into a free option",
+              "Physical delivery settlement applies, requiring full share/cash obligation",
+              "Broker doubles your profit"
+            ],
+            "correct_index": 1,
+            "explanation": "NSE stock derivatives are physically settled upon expiry."
+          }
+        ]
+      },
+      {
+        "id": "m4_options_basics",
+        "module_id": "mod_4",
+        "chapter_number": 12,
+        "title": "Options Fundamentals: Calls, Puts, Strikes & Option Chains",
+        "read_time_min": 7,
+        "level": "Intermediate",
+        "summary": "Learn the exact difference between buying rights (Options) vs obligations (Futures), and decode an NSE Option Chain.",
+        "sections": [
+          {
+            "heading": "1. Call Options (CE) vs. Put Options (PE)",
+            "paragraphs": [
+              "An Option gives the buyer the RIGHT — not the obligation — to buy or sell an asset at a fixed Strike Price before Expiry, in exchange for paying an upfront Premium.",
+              "A Call Option (CE) gains value when the underlying price rises; think of it as a bullish ticket. A Put Option (PE) gains value when the underlying price falls; think of it as crash insurance for your portfolio."
+            ]
+          },
+          {
+            "heading": "2. Buyer vs. Seller Asymmetry",
+            "paragraphs": [
+              "Option Buyers pay the premium upfront: maximum loss is strictly capped at the premium paid, while upside can be large — BUT time works against the buyer every single day.",
+              "Option Sellers (Writers) collect the premium upfront: maximum profit is capped at the premium received, while losses can be unlimited (unless hedged via spreads) — requiring full SPAN + Exposure margin."
+            ]
+          },
+          {
+            "heading": "3. ITM, ATM, OTM & Intrinsic vs. Time Value",
+            "paragraphs": [
+              "If NIFTY Spot is 26,000: a 25,800 CE is In-The-Money (ITM — already has ₹200 intrinsic value); a 26,000 CE is At-The-Money (ATM); a 26,300 CE is Out-of-The-Money (OTM — pure time/hope value, expires at ₹0 unless NIFTY surges past 26,300 before expiry)."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Option Premium Breakdown & Breakeven",
+          "formula": "Premium = Intrinsic Value + Time Value   |   Call Breakeven = Strike + Premium Paid",
+          "example": "Buying NIFTY 26,000 CE for ₹180 breaks even at expiry ONLY above 26,180. Anywhere below 26,000, the option expires worthless (₹0)."
+        },
+        "indian_example": "When traders buy cheap '₹10 hero-or-zero' far-OTM weekly NIFTY Calls on expiry morning, NIFTY must move massively in hours just to reach breakeven — which is why >95% of far-OTM weekly lottery tickets expire at ₹0.",
+        "common_trap": "Buying cheap far-OTM weekly options because 'risk is small' — repeatedly losing ₹5,000 ten times in a row destroys ₹50,000 quietly.",
+        "key_takeaways": [
+          "Call (CE) = upside right; Put (PE) = downside insurance right.",
+          "Option Buyer has capped risk but fights time decay; Option Seller collects time decay but carries tail risk.",
+          "Every OTM option consists of 100% Time Value and expires at ₹0 if spot never crosses the strike."
+        ],
+        "quiz": [
+          {
+            "question": "If NIFTY Spot is 25,900, which option is In-The-Money (ITM)?",
+            "options": ["26,200 Call (CE)", "25,700 Call (CE)", "25,500 Put (PE)"],
+            "correct_index": 1,
+            "explanation": "A 25,700 Call already has ₹200 of intrinsic value because Spot (25,900) is above Strike (25,700)."
+          },
+          {
+            "question": "You buy a 26,000 Call at ₹150 premium. At expiry, NIFTY closes at 26,080. What is your net result (before charges)?",
+            "options": ["+₹80 profit", "-₹70 net loss", "+₹150 profit"],
+            "correct_index": 1,
+            "explanation": "Option expires worth ₹80 intrinsic value, minus ₹150 premium paid = -₹70 net loss."
+          }
+        ]
+      },
+      {
+        "id": "m4_options_greeks",
+        "module_id": "mod_4",
+        "chapter_number": 13,
+        "title": "Option Greeks (Delta, Theta, Gamma, Vega) & SEBI Reality Check",
+        "read_time_min": 6,
+        "level": "Advanced",
+        "summary": "Understand why you can guess market direction right and STILL lose money in Options due to Theta decay and IV Crush.",
+        "sections": [
+          {
+            "heading": "1. The Four Essential Greeks",
+            "paragraphs": [
+              "Option prices do not move purely with stock price; four mathematical forces drive every tick:"
+            ],
+            "bullets": [
+              "Delta (Δ): How many rupees the option moves for every ₹1 move in Spot (ATM options have ~0.50 Delta; deep ITM ~0.85; far OTM ~0.15).",
+              "Theta (Θ — Time Decay): How much premium evaporates every single day as expiry approaches. Theta accelerates violently in the final 3 days before expiry, bleeding option buyers.",
+              "Vega (ν — Volatility Sensitivity): How much option price jumps or crashes when Implied Volatility (India VIX) changes.",
+              "Gamma (Γ): How fast Delta accelerates near expiry — creating explosive swings on expiry afternoon."
+            ]
+          },
+          {
+            "heading": "2. IV Crush (The Earnings & Event Trap)",
+            "paragraphs": [
+              "Before a major event (Infosys earnings, RBI policy, Budget day), Implied Volatility (IV) inflates option premiums dramatically. Once the news is announced, uncertainty vanishes and IV collapses ('IV Crush'). Even if the stock moves 2% in your favor, a drop in Vega + Theta can leave option buyers with a loss!"
+            ]
+          },
+          {
+            "heading": "3. SEBI's Official Study on Retail F&O Traders",
+            "paragraphs": [
+              "SEBI's landmark studies on Indian individual F&O traders found that roughly 9 out of 10 individual F&O traders lose money over time, with transaction costs (STT, exchange fees, brokerage, GST) eating a huge share of gross returns. Treat F&O strictly as a disciplined hedging or defined-risk tool — never as a shortcut to bypass equity investing."
+            ]
+          }
+        ],
+        "indian_example": "Before TCS quarterly results, an ATM option might price in a ±4.5% expected move. If TCS opens +2% higher the next morning, uncertainty disappears, IV drops from 34% to 18%, and both Calls and Puts can drop in price simultaneously.",
+        "common_trap": "Buying naked ATM/OTM options right before earnings or Union Budget expecting easy profits — IV Crush punishes buyers unless the move exceeds what was already priced in.",
+        "key_takeaways": [
+          "Delta = direction speed; Theta = daily time decay; Vega = IV sensitivity; Gamma = expiry acceleration.",
+          "Theta hurts option buyers every day the market moves sideways.",
+          "SEBI data shows >90% of individual F&O traders lose money; build core wealth in cash equities/index funds first."
+        ],
+        "quiz": [
+          {
+            "question": "Which Greek measures the daily loss of an option's value purely due to time passing?",
+            "options": ["Delta", "Theta", "Vega"],
+            "correct_index": 1,
+            "explanation": "Theta measures time decay per day as an option approaches expiration."
+          },
+          {
+            "question": "Why can an option buyer lose money right after company earnings even when the stock moves slightly in their predicted direction?",
+            "options": [
+              "IV Crush (Vega drop) reduces option premium once event uncertainty ends",
+              "Exchanges cancel options after results",
+              "Delta becomes zero automatically"
+            ],
+            "correct_index": 0,
+            "explanation": "High pre-event Implied Volatility collapses post-announcement, deflating option prices."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod_5",
+    "number": 5,
+    "title": "Portfolio Construction & Quantitative Risk",
+    "subtitle": "Position sizing, correlation risk, Alpha/Beta/Sharpe/VaR math, and systematic rebalancing.",
+    "chapters": [
+      {
+        "id": "m5_diversification",
+        "module_id": "mod_5",
+        "chapter_number": 14,
+        "title": "Position Sizing, Sweet Spot & Correlation Clusters",
+        "read_time_min": 5,
+        "level": "Intermediate",
+        "summary": "Design a focused 15–25 stock portfolio where winners actually move the needle and twin stocks don't double your hidden risk.",
+        "sections": [
+          {
+            "heading": "1. The 15–25 Stock Sweet Spot",
+            "paragraphs": [
+              "Owning 2–3 stocks exposes you to catastrophic company risk. Owning 50+ stocks creates a 'closet index' you cannot monitor, stuffed with tiny <1% positions whose wins barely impact total wealth. Between 15 and 25 stocks across 5–7 distinct sectors captures ~90% of diversification benefit while keeping conviction meaningful."
+            ]
+          },
+          {
+            "heading": "2. Hidden Correlation Risk",
+            "paragraphs": [
+              "True diversification depends on correlation (r), not stock count. Two stocks with daily return correlation r >= 0.75 (such as two PSU oil marketers or two power lenders) behave like one larger bet. Sum their portfolio weights when checking risk limits."
+            ]
+          }
+        ],
+        "indian_example": "In a 52-stock portfolio, cutting 15 tiny 0.4%–0.8% holdings and rotating into 3–4 core sectors or a NIFTY 50 ETF simplifies tracking without raising volatility.",
+        "common_trap": "Collecting 1-share or ₹5,000 'souvenir positions' in 30 different IPOs and tips until your portfolio becomes unmanageable.",
+        "key_takeaways": [
+          "Target 15–25 well-understood positions with 3–8% core weights.",
+          "Audit tiny <1% tail positions regularly: scale up with conviction or consolidate.",
+          "Check Quant Lab's Correlation Clusters to avoid holding duplicate twin bets."
+        ],
+        "quiz": [
+          {
+            "question": "If a 0.6% portfolio position doubles (+100%), how much does your total portfolio value rise?",
+            "options": ["+60%", "+6.0%", "+0.6%"],
+            "correct_index": 2,
+            "explanation": "Portfolio contribution = Weight × Stock Return = 0.6% × 100% = +0.6%."
+          },
+          {
+            "question": "Two stocks show r = 0.85 daily correlation. What does this indicate?",
+            "options": [
+              "They move in almost identical lockstep, providing weak diversification between them",
+              "They always move in opposite directions",
+              "One is risk-free"
+            ],
+            "correct_index": 0,
+            "explanation": "High positive correlation near +1.0 means both stocks share the same risk drivers."
+          }
+        ]
+      },
+      {
+        "id": "m5_quant_metrics",
+        "module_id": "mod_5",
+        "chapter_number": 15,
+        "title": "Alpha, Beta, Sharpe, Sortino & 95% Value at Risk (VaR)",
+        "read_time_min": 6,
+        "level": "Intermediate",
+        "summary": "Master the institutional risk metrics displayed in your Analytics Lab so you judge return quality, not just raw profit.",
+        "sections": [
+          {
+            "heading": "1. Beta & Jensen's Alpha",
+            "paragraphs": [
+              "Beta measures sensitivity to NIFTY 50 (1.0 = moves with NIFTY; 0.8 = 20% calmer; 1.3 = 30% wilder). Jensen's Alpha measures the excess return earned above what your Beta predicted. Positive Alpha means your stock selection actually added value beyond holding a NIFTY index fund."
+            ]
+          },
+          {
+            "heading": "2. Sharpe, Sortino & 95% VaR",
+            "paragraphs": [
+              "Sharpe Ratio = (Portfolio Return - Risk-Free 6.5%) / Annualized Volatility. Above 1.0 is healthy; above 1.5 is elite. Sortino Ratio improves on Sharpe by penalizing ONLY downside volatility rather than upside spikes.",
+              "95% Historical 1-Day Value at Risk (VaR) translates volatility into rupees: if VaR is ₹30,000, on 19 out of 20 normal days your daily drop should stay within ₹30,000."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Risk-Adjusted Performance Formulas",
+          "formula": "Sharpe = (Rp - Rf) / σp   |   Alpha = Rp - [Rf + β × (Rm - Rf)]",
+          "example": "Portfolio 22% return, 16% vol, Rf 6.5% -> Sharpe = (22 - 6.5) / 16 = 0.97."
+        },
+        "indian_example": "A portfolio returning +22.7% with 16.6% volatility and Beta 0.93 against a flat +1.6% NIFTY year generates +20.75% Alpha — showing real skill beyond market luck.",
+        "common_trap": "Bragging about +30% returns in a bull run while taking Beta 1.8 risk — when NIFTY drops -15%, a 1.8-Beta portfolio crashes -27%.",
+        "key_takeaways": [
+          "Sharpe >= 1.0 indicates strong return per unit of total risk.",
+          "Sortino ignores 'good' upside volatility and focuses purely on downside risk.",
+          "Use 95% VaR in rupees to verify you can sleep calmly during normal market dips."
+        ],
+        "quiz": [
+          {
+            "question": "How does Sortino Ratio improve on Sharpe Ratio?",
+            "options": [
+              "Sortino ignores inflation",
+              "Sortino penalizes only downside volatility instead of penalizing upside gains",
+              "Sortino multiplies returns by Beta"
+            ],
+            "correct_index": 1,
+            "explanation": "Upside price spikes increase standard deviation in Sharpe, whereas Sortino isolates harmful downside swings."
+          },
+          {
+            "question": "What does Positive Alpha (+5%) mean?",
+            "options": [
+              "Your portfolio outperformed its Beta-adjusted NIFTY 50 expectation by 5%",
+              "You paid 5% brokerage",
+              "Volatility is 5%"
+            ],
+            "correct_index": 0,
+            "explanation": "Positive Alpha measures outperformance beyond benchmark market exposure."
+          }
+        ]
+      },
+      {
+        "id": "m5_rebalancing",
+        "module_id": "mod_5",
+        "chapter_number": 16,
+        "title": "Profit Booking, Trailing Stops & Portfolio Rebalancing",
+        "read_time_min": 5,
+        "level": "Intermediate",
+        "summary": "Build a repeatable rulebook for trimming oversized winners, cutting broken laggards, and rotating capital calmly.",
+        "sections": [
+          {
+            "heading": "1. Watering Flowers, Not Weeds",
+            "paragraphs": [
+              "Beginners often sell their best compounding winners early at +20% while clinging to -35% laggards forever. Instead, use trailing stop-losses (e.g., exiting if a +40% winner breaks below its 50-DMA or drops 12% from peak) so great trends keep compounding."
+            ]
+          },
+          {
+            "heading": "2. Quarterly Rebalancing Rules",
+            "paragraphs": [
+              "Once a quarter, review every holding against three questions: (1) Has any single stock grown above 10–12% weight where a surprise crash hurts too much? (2) Which holdings sit below 200-DMA AND down >20% with weakening earnings? (3) Can freeing weak tail capital improve my Sharpe Ratio in the What-If Simulator?"
+            ]
+          }
+        ],
+        "indian_example": "Using the What-If Simulator to drop 5 critical laggards and rotate into NIFTY 50 ETF or top winners immediately shows whether your Sharpe Ratio and Max Drawdown improve before you place a single order.",
+        "common_trap": "Rebalancing every week based on daily news — frequent churn rack up STT, brokerage, and 20% STCG taxes.",
+        "key_takeaways": [
+          "Review portfolio weights quarterly or semi-annually, not hourly.",
+          "Trail stops on big winners instead of capping upside prematurely.",
+          "Simulate exits in the What-If Sandbox before rotating capital."
+        ],
+        "quiz": [
+          {
+            "question": "Why should rebalancing be done quarterly or semi-annually rather than weekly?",
+            "options": [
+              "Frequent trading increases STT, brokerage charges, and short-term capital gains taxes",
+              "NSE forbids weekly selling",
+              "Prices only change once a quarter"
+            ],
+            "correct_index": 0,
+            "explanation": "Excessive turnover erodes net returns through transaction costs and 20% STCG taxes."
+          },
+          {
+            "question": "What does a trailing stop-loss accomplish on a winning stock?",
+            "options": [
+              "Forces immediate sale at +5%",
+              "Lets the winner keep running while locking in a floor below its rising peak",
+              "Eliminates capital gains tax"
+            ],
+            "correct_index": 1,
+            "explanation": "A trailing stop moves upward with price, protecting gains without capping upside."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mod_6",
+    "number": 6,
+    "title": "Behavioral Finance & Indian Taxation",
+    "subtitle": "Master emotional biases revealed in your trade history and keep more returns legally under Indian tax rules.",
+    "chapters": [
+      {
+        "id": "m6_psychology",
+        "module_id": "mod_6",
+        "chapter_number": 17,
+        "title": "Disposition Effect, FOMO & Averaging Down Traps",
+        "read_time_min": 5,
+        "level": "Beginner",
+        "summary": "Fix the psychological habits that quietly ruin good stock selection: cutting winners early, nursing losers, and revenge trading.",
+        "sections": [
+          {
+            "heading": "1. The Disposition Effect",
+            "paragraphs": [
+              "Behavioral finance studies show retail investors feel the pain of realizing a ₹10,000 loss roughly twice as strongly as the joy of booking a ₹10,000 gain. As a result, we lock in small green winners quickly to 'feel right', while refusing to sell losers because we do not want to admit an error.",
+              "Your Trade Forensics tab measures this directly via Disposition Ratio = Avg Loss Holding Days / Avg Win Holding Days."
+            ]
+          },
+          {
+            "heading": "2. Averaging Down & Confirmation Bias",
+            "paragraphs": [
+              "Adding more cash to a falling stock purely to lower your average price concentrates capital right inside your weakest idea. Always ask: 'If I had ₹50,000 fresh cash today and didn't own this stock, would I buy it?' If the honest answer is no, stop averaging down."
+            ]
+          }
+        ],
+        "indian_example": "In real retail trade ledgers, holding losing trades ~335 days while selling winning trades in ~206 days (a 1.6x Disposition Ratio) often makes the >365-day holding bucket net negative — because short-term mistakes turned into involuntary long-term holds.",
+        "common_trap": "Waiting years 'just to break even' at your exact buy price while missing +40% rallies in healthy leaders.",
+        "key_takeaways": [
+          "Measure your Disposition Ratio in Trade Forensics (aim for <= 1.1x).",
+          "Use the 'fresh cash today' test on every deep loser.",
+          "Write a 1-sentence buy thesis when entering; exit if that thesis breaks."
+        ],
+        "quiz": [
+          {
+            "question": "What does a Disposition Ratio of 1.7x reveal about trading habits?",
+            "options": [
+              "Losing trades are held 1.7x longer than winning trades",
+              "Winners are held 1.7x longer than losers",
+              "Trades are 1.7x profitable"
+            ],
+            "correct_index": 0,
+            "explanation": "Disposition Ratio compares average holding duration of losers divided by winners."
+          },
+          {
+            "question": "What is the best objective check before averaging down on a -25% losing stock?",
+            "options": [
+              "Ask whether you would buy the stock today with fresh cash based on current fundamentals and trend",
+              "Check if the share price looks lower than last month",
+              "Double down automatically"
+            ],
+            "correct_index": 0,
+            "explanation": "Re-evaluating with fresh-cash objectivity avoids throwing good money after broken theses."
+          }
+        ]
+      },
+      {
+        "id": "m6_indian_taxes",
+        "module_id": "mod_6",
+        "chapter_number": 18,
+        "title": "Indian Taxes: STCG (20%), LTCG (12.5%), F&O & Tax-Loss Harvesting",
+        "read_time_min": 6,
+        "level": "Intermediate",
+        "summary": "Navigate post-July 2024 Indian equity tax rates, F&O business income reporting, and legal year-end tax harvesting.",
+        "sections": [
+          {
+            "heading": "1. Delivery Equity Capital Gains (India Rules)",
+            "paragraphs": [
+              "Holding period determines your tax slab on listed NSE/BSE shares and equity mutual funds:"
+            ],
+            "bullets": [
+              "Short-Term Capital Gains (STCG — held <= 12 months): Taxed at a flat 20% (plus cess/surcharge).",
+              "Long-Term Capital Gains (LTCG — held > 12 months): First ₹1,25,000 of LTCG per financial year is tax-exempt! Gains above ₹1.25 lakh are taxed at 12.5%."
+            ]
+          },
+          {
+            "heading": "2. F&O & Intraday Income (Business Income)",
+            "paragraphs": [
+              "Unlike delivery shares, Intraday Equity profits are classified as Speculative Business Income, and Futures & Options (F&O) profits are classified as Non-Speculative Business Income — taxed at your personal income tax slab (reported in ITR-3, with tax audit rules applicable depending on turnover/profit thresholds). Losses from F&O can be carried forward for up to 8 years if filed before the ITR due date."
+            ]
+          },
+          {
+            "heading": "3. Legal Tax-Loss Harvesting Before March 31",
+            "paragraphs": [
+              "Short-term capital losses can offset BOTH STCG and LTCG, whereas long-term capital losses can offset ONLY LTCG. Booking genuine unrealized losses on weak stocks before March 31 shrinks your taxable capital gains pool legally while freeing cash to deploy into stronger opportunities."
+            ]
+          }
+        ],
+        "formula_box": {
+          "label": "Tax-Loss Harvesting Savings Estimate",
+          "formula": "STCG Tax Saved = Offset Loss × 20%   |   Annual LTCG Free Allowance = ₹1,25,000",
+          "example": "Booking ₹80,000 of short-term unrealized loss against ₹3,00,000 realized STCG reduces tax by ₹16,000 (plus cess)."
+        },
+        "indian_example": "If you booked ₹4,00,000 STCG during the year (₹80,000 tax liability) and exit dead laggards sitting at -₹95,000 unrealized loss before March 31, you save ~₹19,000 in tax immediately.",
+        "common_trap": "Forgetting to file your ITR before the deadline after an F&O loss year — missing the deadline forfeits your right to carry forward losses against future profits.",
+        "key_takeaways": [
+          "Hold strong winners >12 months when possible to drop tax from 20% STCG to 12.5% LTCG (with ₹1.25L annual exemption).",
+          "F&O trading is taxed as non-speculative business income at slab rates (ITR-3), not capital gains.",
+          "Use the Tax-Loss Harvesting Optimizer in Analytics Lab every February–March."
+        ],
+        "quiz": [
+          {
+            "question": "Under current Indian tax rules, what is the annual tax-free exemption limit on Long-Term Capital Gains (LTCG) from listed equities?",
+            "options": ["₹50,000", "₹1,25,000", "₹5,00,000"],
+            "correct_index": 1,
+            "explanation": "LTCG up to ₹1,25,000 per financial year on listed equities/equity funds is exempt; excess is taxed at 12.5%."
+          },
+          {
+            "question": "How are Futures & Options (F&O) profits classified for Indian Income Tax?",
+            "options": ["Long-Term Capital Gains", "Non-Speculative Business Income taxed at slab rates (ITR-3)", "Tax-free agricultural income"],
+            "correct_index": 1,
+            "explanation": "F&O is treated as non-speculative business income under Section 43(5) and reported on ITR-3."
+          }
+        ]
+      }
+    ]
+  }
+]

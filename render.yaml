@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: findot-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: PUBLIC_DEMO_MODE
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: SSFA_JWT_SECRET
+        generateValue: true

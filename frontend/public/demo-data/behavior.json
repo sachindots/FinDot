@@ -1,0 +1,246 @@
+{
+  "edge": {
+    "profit_factor": 1.24,
+    "expectancy_inr": 276.67,
+    "avg_win_inr": 2009.41,
+    "avg_loss_inr": -3931.43,
+    "payoff_ratio": 0.51,
+    "gross_profit": 34160.0,
+    "gross_loss": -27520.0,
+    "max_win_streak": 5,
+    "max_loss_streak": 2
+  },
+  "disposition": {
+    "avg_win_hold_days": 41.8,
+    "avg_loss_hold_days": 356.4,
+    "disposition_ratio": 8.52,
+    "verdict": "High Disposition Bias (8.5x): You hold losing trades ~356 days vs. cutting winners in ~42 days. Letting winners run longer could materially lift returns."
+  },
+  "horizon_buckets": [
+    {
+      "bucket": "0\u20137d",
+      "trades": 0,
+      "win_rate_pct": 0.0,
+      "total_pl": 0,
+      "avg_pl": 0.0
+    },
+    {
+      "bucket": "8\u201330d",
+      "trades": 2,
+      "win_rate_pct": 100.0,
+      "total_pl": 3275.0,
+      "avg_pl": 1637.5
+    },
+    {
+      "bucket": "31\u201390d",
+      "trades": 15,
+      "win_rate_pct": 100.0,
+      "total_pl": 30885.0,
+      "avg_pl": 2059.0
+    },
+    {
+      "bucket": "91\u2013365d",
+      "trades": 3,
+      "win_rate_pct": 0.0,
+      "total_pl": -11120.0,
+      "avg_pl": -3706.67
+    },
+    {
+      "bucket": ">365d",
+      "trades": 4,
+      "win_rate_pct": 0.0,
+      "total_pl": -16400.0,
+      "avg_pl": -4100.0
+    }
+  ],
+  "cumulative_monthly": [
+    {
+      "month": "2024-04",
+      "monthly_pl": 2100.0,
+      "cumulative_pl": 2100.0
+    },
+    {
+      "month": "2024-05",
+      "monthly_pl": 1350.0,
+      "cumulative_pl": 3450.0
+    },
+    {
+      "month": "2024-06",
+      "monthly_pl": 3325.0,
+      "cumulative_pl": 6775.0
+    },
+    {
+      "month": "2024-08",
+      "monthly_pl": 2880.0,
+      "cumulative_pl": 9655.0
+    },
+    {
+      "month": "2024-09",
+      "monthly_pl": -910.0,
+      "cumulative_pl": 8745.0
+    },
+    {
+      "month": "2024-10",
+      "monthly_pl": 1950.0,
+      "cumulative_pl": 10695.0
+    },
+    {
+      "month": "2024-11",
+      "monthly_pl": 2040.0,
+      "cumulative_pl": 12735.0
+    },
+    {
+      "month": "2024-12",
+      "monthly_pl": 2250.0,
+      "cumulative_pl": 14985.0
+    },
+    {
+      "month": "2025-01",
+      "monthly_pl": -4000.0,
+      "cumulative_pl": 10985.0
+    },
+    {
+      "month": "2025-02",
+      "monthly_pl": 1800.0,
+      "cumulative_pl": 12785.0
+    },
+    {
+      "month": "2025-03",
+      "monthly_pl": -1160.0,
+      "cumulative_pl": 11625.0
+    },
+    {
+      "month": "2025-04",
+      "monthly_pl": -4900.0,
+      "cumulative_pl": 6725.0
+    },
+    {
+      "month": "2025-06",
+      "monthly_pl": 1875.0,
+      "cumulative_pl": 8600.0
+    },
+    {
+      "month": "2025-07",
+      "monthly_pl": -2700.0,
+      "cumulative_pl": 5900.0
+    },
+    {
+      "month": "2025-08",
+      "monthly_pl": 1610.0,
+      "cumulative_pl": 7510.0
+    },
+    {
+      "month": "2025-10",
+      "monthly_pl": 1950.0,
+      "cumulative_pl": 9460.0
+    },
+    {
+      "month": "2025-11",
+      "monthly_pl": -3000.0,
+      "cumulative_pl": 6460.0
+    },
+    {
+      "month": "2026-01",
+      "monthly_pl": 2280.0,
+      "cumulative_pl": 8740.0
+    },
+    {
+      "month": "2026-03",
+      "monthly_pl": -3600.0,
+      "cumulative_pl": 5140.0
+    },
+    {
+      "month": "2026-06",
+      "monthly_pl": 1500.0,
+      "cumulative_pl": 6640.0
+    }
+  ],
+  "tax_harvesting": {
+    "realized_stcg_pool": 23040.0,
+    "stcg_tax_rate_pct": 20,
+    "total_harvestable_loss": -44684.1,
+    "max_est_tax_saving": 4608.0,
+    "candidates": [
+      {
+        "symbol": "TCS",
+        "sector": "Technology",
+        "invested_value": 45360.0,
+        "current_value": 32316.0,
+        "unrealized_loss": -13044.0,
+        "loss_pct": -28.76,
+        "est_tax_saving_stcg": 2608.8,
+        "drawdown_from_52w_pct": -19.61
+      },
+      {
+        "symbol": "INFY",
+        "sector": "Technology",
+        "invested_value": 45600.0,
+        "current_value": 37584.0,
+        "unrealized_loss": -8016.0,
+        "loss_pct": -17.58,
+        "est_tax_saving_stcg": 1603.2,
+        "drawdown_from_52w_pct": -27.5
+      },
+      {
+        "symbol": "ABFRL",
+        "sector": "Consumer Cyclical",
+        "invested_value": 16120.0,
+        "current_value": 9861.8,
+        "unrealized_loss": -6258.2,
+        "loss_pct": -38.82,
+        "est_tax_saving_stcg": 1251.64,
+        "drawdown_from_52w_pct": -52.27
+      },
+      {
+        "symbol": "ITC",
+        "sector": "Consumer Defensive",
+        "invested_value": 35500.0,
+        "current_value": 30050.0,
+        "unrealized_loss": -5450.0,
+        "loss_pct": -15.35,
+        "est_tax_saving_stcg": 1090.0,
+        "drawdown_from_52w_pct": -26.62
+      },
+      {
+        "symbol": "HDFCBANK",
+        "sector": "Financial Services",
+        "invested_value": 44325.0,
+        "current_value": 38992.5,
+        "unrealized_loss": -5332.5,
+        "loss_pct": -12.03,
+        "est_tax_saving_stcg": 1066.5,
+        "drawdown_from_52w_pct": -13.9
+      },
+      {
+        "symbol": "BPCL",
+        "sector": "Energy",
+        "invested_value": 31320.0,
+        "current_value": 26743.5,
+        "unrealized_loss": -4576.5,
+        "loss_pct": -14.61,
+        "est_tax_saving_stcg": 915.3,
+        "drawdown_from_52w_pct": -24.13
+      },
+      {
+        "symbol": "IOC",
+        "sector": "Energy",
+        "invested_value": 25280.0,
+        "current_value": 23801.6,
+        "unrealized_loss": -1478.4,
+        "loss_pct": -5.85,
+        "est_tax_saving_stcg": 295.68,
+        "drawdown_from_52w_pct": -21.27
+      },
+      {
+        "symbol": "RELIANCE",
+        "sector": "Energy",
+        "invested_value": 46900.0,
+        "current_value": 46371.5,
+        "unrealized_loss": -528.5,
+        "loss_pct": -1.13,
+        "est_tax_saving_stcg": 105.7,
+        "drawdown_from_52w_pct": -17.8
+      }
+    ]
+  }
+}

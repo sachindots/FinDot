@@ -1,0 +1,11 @@
+{
+  "user": {
+    "id": 2,
+    "email": "demo@ssfa.app",
+    "name": "Beginner Starter",
+    "broker_name": "Zerodha / Multi-Broker",
+    "experience_level": "beginner",
+    "is_demo": 1,
+    "created_at": "2026-12-09 14:22:35"
+  }
+}

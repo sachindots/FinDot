@@ -1,0 +1,66 @@
+{
+  "sector_allocation": {
+    "title": "Sector Allocation & Performance",
+    "what_it_measures": "Shows how much of your live portfolio money sits in each industry sector (such as Financial Services, Industrials, or Energy).",
+    "how_to_read": "Longer bars hold more of your total capital. Compare each sector's portfolio weight against its net P&L in the table beside it.",
+    "healthy_sign": "Balanced weights where no single sector exceeds 25\u201330%, and your largest sectors are contributing positive returns.",
+    "warning_sign": "One sector dominates 35%+ of your money or holds multiple deep losers at the same time.",
+    "related_lesson_id": "pe_and_sectors"
+  },
+  "equity_curve": {
+    "title": "1-Year Backtest: Portfolio vs. NIFTY 50",
+    "what_it_measures": "Compares how \u20b9100 invested across your current portfolio weights would have grown over the last 12 months versus \u20b9100 in the NIFTY 50 index.",
+    "how_to_read": "Both lines start at 100. When the green line sits above the dashed NIFTY 50 line, your stock mix outperformed the benchmark.",
+    "healthy_sign": "Your portfolio climbs steadily with NIFTY 50 or recovers faster after market dips (positive Alpha).",
+    "warning_sign": "Your curve drifts consistently below NIFTY 50 while showing steeper jagged drops.",
+    "related_lesson_id": "risk_adjusted_returns"
+  },
+  "underwater_drawdown": {
+    "title": "Underwater Drawdown Curve",
+    "what_it_measures": "Tracks how far your portfolio and NIFTY 50 fell from their previous highest peak at every point over the past year.",
+    "how_to_read": "0% means at an all-time 1-year high; -10% means 10% below the recent peak. Shallower blue dips mean smoother downside protection.",
+    "healthy_sign": "Your portfolio's blue area stays shallower than NIFTY 50's red area during market corrections.",
+    "warning_sign": "Deep, prolonged valleys below -20% that take many months to climb back to 0%.",
+    "related_lesson_id": "drawdown_math"
+  },
+  "risk_return_quadrant": {
+    "title": "Risk vs. Return Quadrant",
+    "what_it_measures": "Plots every stock by its daily price swing (Annualized Volatility on X-axis) against your unrealized return % (Y-axis). Bubble size reflects portfolio weight.",
+    "how_to_read": "Top-left = Steady Compounders (low volatility, positive gain). Top-right = High-Beta Leaders. Bottom-right = High-Risk Laggards.",
+    "healthy_sign": "Your biggest bubbles sit in the top-left or top-right (winners with controlled risk).",
+    "warning_sign": "Large bubbles sitting in the bottom-right quadrant (high volatility + negative P&L).",
+    "related_lesson_id": "market_cap_risk"
+  },
+  "correlation_clusters": {
+    "title": "Hidden Correlation Clusters",
+    "what_it_measures": "Measures how strongly pairs of your stocks move together day by day (correlation r from -1.0 to +1.0).",
+    "how_to_read": "r near +0.80 means two stocks move almost like twins. Combined weight shows how much money sits in that shared bet.",
+    "healthy_sign": "Average pairwise correlation across the whole portfolio stays below 0.35.",
+    "warning_sign": "Multiple pairs above r = 0.75 carrying heavy combined weight in the same niche.",
+    "related_lesson_id": "correlation_clusters"
+  },
+  "holding_horizon": {
+    "title": "Net P&L by Holding Horizon",
+    "what_it_measures": "Groups all your past closed trades by how many days you held them, showing which timeframe actually generated profits.",
+    "how_to_read": "Green bars mean net profitable holding periods; red bars show timeframes where losses accumulated. Check Win Rate (WR) beneath each bar.",
+    "healthy_sign": "Positive P&L across your primary holding style with controlled losses in longer buckets.",
+    "warning_sign": "Big red bars in the >365d bucket \u2014 often a sign of losers held too long hoping to break even.",
+    "related_lesson_id": "disposition_effect"
+  },
+  "cumulative_realized": {
+    "title": "Cumulative Realized Equity Curve",
+    "what_it_measures": "Shows your running total booked profits and losses month by month across your entire trading history.",
+    "how_to_read": "An upward-sloping curve means your closed trades consistently compounded capital over time; sharp drops mark major realized loss events.",
+    "healthy_sign": "Smooth staircase climb with shallow, short-lived dips.",
+    "warning_sign": "A single steep drop erasing months of steady gains (sign of oversized losing trades).",
+    "related_lesson_id": "averaging_down_trap"
+  },
+  "yearly_realized": {
+    "title": "Yearly Realized P&L (STCG vs. LTCG)",
+    "what_it_measures": "Breaks down your booked profits and losses by calendar year, separated into Short-Term (<12 months) and Long-Term (>=12 months).",
+    "how_to_read": "Blue bars show STCG (taxed at 20% in India) and purple bars show LTCG (taxed at 12.5% above \u20b91.25L exemption).",
+    "healthy_sign": "Consistent positive years and mindful tax planning when STCG grows large.",
+    "warning_sign": "Large negative LTCG alongside big STCG \u2014 check if tax-loss harvesting before March 31 helps.",
+    "related_lesson_id": "indian_tax_harvesting"
+  }
+}

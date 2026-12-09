@@ -1,0 +1,15 @@
+holdings.csv
+GL_Summary_*.xlsx
+*.xlsx
+*.db
+*.db.*
+*.db-wal
+*.db-shm
+.env
+.env.*
+backend/.venv/
+**/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.git/
+blog/

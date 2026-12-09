@@ -1,0 +1,470 @@
+[
+  {
+    "id": "nifty_vix_basics",
+    "track": "market_basics",
+    "track_label": "Market Foundations",
+    "title": "Reading NIFTY 50 & India VIX Like a Pro",
+    "read_time_min": 2,
+    "difficulty": "Beginner",
+    "summary": "Understand how India's benchmark index and fear gauge work together so you never panic on noisy market days.",
+    "core_concept": "NIFTY 50 tracks the 50 largest, most liquid Indian companies on NSE and acts as the yardstick for your portfolio. India VIX measures expected 30-day market volatility (fear). When VIX is below 15, markets are usually calm; between 15 and 20, expect choppy swings; above 20, fear is elevated and daily swings can be sharp.",
+    "indian_example": "If your portfolio falls -0.8% on a day when NIFTY 50 drops -1.5% and India VIX jumps above 21, your stocks actually held up better than the market. Always compare your return against NIFTY 50 before reacting.",
+    "checklist": [
+      "Check NIFTY 50 and India VIX before judging your portfolio's single-day move.",
+      "When India VIX > 20, avoid lump-sum impulsive buys and prefer staggered entries.",
+      "Measure your 1-year return against NIFTY 50 to see if stock picking is adding Alpha."
+    ],
+    "trigger_key": "always_useful",
+    "quiz": [
+      {
+        "question": "If India VIX rises above 22, what does it usually signal?",
+        "options": [
+          "Guaranteed market crash tomorrow",
+          "Higher expected 30-day price swings and market nervousness",
+          "Zero trading volume on NSE"
+        ],
+        "correct_index": 1,
+        "explanation": "India VIX measures expected annualized volatility over the next 30 days. Elevated VIX means wider swings, not a guaranteed direction."
+      },
+      {
+        "question": "Your portfolio gains +12% in a year while NIFTY 50 gains +18%. What happened?",
+        "options": [
+          "You beat the market with positive Alpha",
+          "You made money, but underperformed the passive benchmark",
+          "Your Beta must be above 2.0"
+        ],
+        "correct_index": 1,
+        "explanation": "Positive absolute returns can still lag the benchmark. Comparing against NIFTY 50 tells you whether active stock picking paid off."
+      }
+    ]
+  },
+  {
+    "id": "pe_and_sectors",
+    "track": "market_basics",
+    "track_label": "Market Foundations",
+    "title": "Understanding P/E Ratios & Sector Concentration",
+    "read_time_min": 3,
+    "difficulty": "Beginner",
+    "summary": "Learn why valuation multiples differ across sectors and why putting too much money in one sector increases hidden risk.",
+    "core_concept": "Price-to-Earnings (P/E) tells you how many rupees investors pay for ₹1 of a company's annual profit. High-growth sectors (like Consumer or Defense) often trade at higher P/E ratios than cyclical or PSU sectors (like Energy or Metals). Sector concentration happens when 30%+ of your portfolio sits in a single sector — one policy or macro shock can hit multiple stocks at once.",
+    "indian_example": "Holding HDFC Bank, Kotak Bank, Bajaj Finance, and AU Bank together may feel like four separate bets, yet all four depend heavily on RBI interest rates and Indian credit cycles.",
+    "checklist": [
+      "Compare a stock's P/E against peers in the same sector, never across unrelated industries.",
+      "Keep any single sector below 25–30% of your total equity portfolio.",
+      "Notice whether your biggest unrealized losses are clustered in one struggling sector."
+    ],
+    "trigger_key": "sector_concentration",
+    "quiz": [
+      {
+        "question": "Why is comparing a PSU bank's P/E directly to an FMCG company's P/E misleading?",
+        "options": [
+          "Different sectors have different growth durability, capital needs, and return on equity",
+          "Banks do not report earnings in India",
+          "FMCG stocks cannot go down"
+        ],
+        "correct_index": 0,
+        "explanation": "Valuation multiples depend on growth visibility and capital intensity, so P/E should always be compared within the same industry."
+      },
+      {
+        "question": "What is the main risk of holding 40% of your portfolio in a single sector?",
+        "options": [
+          "Higher brokerage fees",
+          "One sector-wide regulation or cycle downturn can drag down nearly half your money",
+          "Your dividends get taxed twice"
+        ],
+        "correct_index": 1,
+        "explanation": "Sector concentration reduces true diversification because stocks in the same sector share common macro drivers."
+      }
+    ]
+  },
+  {
+    "id": "market_cap_risk",
+    "track": "market_basics",
+    "track_label": "Market Foundations",
+    "title": "Large, Mid & Small Cap Volatility Explained",
+    "read_time_min": 2,
+    "difficulty": "Beginner",
+    "summary": "Balance stability and growth by understanding how company size changes drawdown depth.",
+    "core_concept": "Large-cap companies (top 100 on NSE) have deep liquidity and steadier earnings, making them core portfolio anchors. Mid-caps and small-caps can grow much faster during bull markets, but routinely fall 30–50% during market corrections.",
+    "indian_example": "During broad NSE pullbacks, NIFTY 50 names like ITC or Reliance typically drop less than small-cap defense or specialty retail stocks.",
+    "checklist": [
+      "Keep at least 50–60% of a beginner portfolio in steady large-cap compounders.",
+      "Limit individual high-volatility small-cap bets to smaller position weights (2–4%).",
+      "Check Annualized Volatility in the Quant Lab before sizing up a new stock."
+    ],
+    "trigger_key": "high_volatility",
+    "quiz": [
+      {
+        "question": "If a small-cap stock has 50% annualized volatility, how should a beginner size it?",
+        "options": [
+          "Make it 25% of the portfolio to maximize profit",
+          "Keep its weight smaller than a steady large-cap so sharp swings do not derail the portfolio",
+          "Ignore volatility completely"
+        ],
+        "correct_index": 1,
+        "explanation": "Position sizing should reflect volatility: higher-swing stocks deserve smaller weights to protect overall portfolio stability."
+      },
+      {
+        "question": "What role do large-cap leaders play in a balanced equity portfolio?",
+        "options": [
+          "They provide liquidity, resilience, and a core anchor during corrections",
+          "They guarantee fixed 15% annual returns",
+          "They are exempt from capital gains tax"
+        ],
+        "correct_index": 0,
+        "explanation": "Large-caps have stronger balance sheets and institutional support, cushioning drawdowns."
+      }
+    ]
+  },
+  {
+    "id": "over_diversification",
+    "track": "portfolio_construction",
+    "track_label": "Portfolio Construction",
+    "title": "The 15–25 Stock Sweet Spot & Tiny Tail Positions",
+    "read_time_min": 3,
+    "difficulty": "Beginner",
+    "summary": "Why owning 45+ stocks or tiny 0.5% positions hurts focus without improving safety.",
+    "core_concept": "Academic studies show that most diversification benefit is captured between 15 and 25 well-chosen stocks across sectors. Beyond 35 stocks, you end up owning a cluttered 'closet index' where winners barely move your wealth, while you still cannot track quarterly earnings for every company. Tiny positions under 1% weight add tracking overhead with negligible impact.",
+    "indian_example": "On a ₹15 lakh portfolio, a 0.4% position is ₹6,000. Even if that stock doubles (+100%), it adds just 0.4% to your total portfolio return.",
+    "checklist": [
+      "Audit every holding below 1% portfolio weight: either build conviction or consolidate.",
+      "Aim for 15–25 meaningful positions you can review once a quarter.",
+      "Use the What-If Simulator's 'Prune <1% Tail' preset to see the impact."
+    ],
+    "trigger_key": "over_diversified",
+    "quiz": [
+      {
+        "question": "If a stock makes up 0.5% of your portfolio and rises +100%, how much does your total portfolio grow?",
+        "options": [
+          "+50%",
+          "+10%",
+          "+0.5%"
+        ],
+        "correct_index": 2,
+        "explanation": "Portfolio impact equals position weight multiplied by stock return (0.5% x 100% = +0.5%)."
+      },
+      {
+        "question": "What is the main drawback of holding 50+ individual stocks as a beginner?",
+        "options": [
+          "It eliminates all market risk",
+          "It dilutes your best ideas and makes monitoring fundamentals unrealistic",
+          "NSE bans holding more than 30 stocks"
+        ],
+        "correct_index": 1,
+        "explanation": "Over-diversification dilutes winners and spreads your attention too thin."
+      }
+    ]
+  },
+  {
+    "id": "correlation_clusters",
+    "track": "portfolio_construction",
+    "track_label": "Portfolio Construction",
+    "title": "Hidden Correlation Risk: Why Similar Stocks Move Together",
+    "read_time_min": 3,
+    "difficulty": "Intermediate",
+    "summary": "Learn how correlation (r) reveals stocks that behave like twins during market stress.",
+    "core_concept": "Correlation ranges from -1.0 to +1.0. Two stocks with correlation above +0.75 move up and down almost in lockstep. Buying two highly correlated stocks in the same sub-industry doubles your exposure to the exact same risk factor rather than diversifying it.",
+    "indian_example": "IOC and BPCL (oil marketing companies) or REC and PFC (power financiers) frequently show daily return correlations above 0.80 because the same crude prices or policy news drive both.",
+    "checklist": [
+      "Check the Correlation Clusters panel in Quant Lab for pairs with r >= 0.75.",
+      "Combine the weights of correlated pairs when checking your true risk concentration.",
+      "Prefer owning the single strongest leader in a niche rather than two near-identical twins."
+    ],
+    "trigger_key": "high_correlation",
+    "quiz": [
+      {
+        "question": "Two stocks in your portfolio have a daily return correlation of +0.85. What does this mean?",
+        "options": [
+          "When one falls sharply, the other will likely rise to protect you",
+          "They tend to rise and fall together, giving less diversification than expected",
+          "They have identical P/E ratios"
+        ],
+        "correct_index": 1,
+        "explanation": "High positive correlation (+0.75 to +1.0) means both stocks react similarly to market drivers."
+      },
+      {
+        "question": "What average pairwise correlation generally indicates healthy diversification across a portfolio?",
+        "options": [
+          "Above 0.80",
+          "Below 0.35",
+          "Exactly 1.0"
+        ],
+        "correct_index": 1,
+        "explanation": "Lower average pairwise correlation means your holdings respond to distinct business drivers."
+      }
+    ]
+  },
+  {
+    "id": "risk_adjusted_returns",
+    "track": "portfolio_construction",
+    "track_label": "Portfolio Construction",
+    "title": "Alpha, Beta & Sharpe Ratio in Plain English",
+    "read_time_min": 3,
+    "difficulty": "Intermediate",
+    "summary": "Discover whether your returns came from genuine skill or simply taking wilder risks.",
+    "core_concept": "Beta measures how sensitive your portfolio is to NIFTY 50 (Beta 1.0 moves with NIFTY; 0.8 is calmer; 1.3 swings harder). Alpha is the extra return you earned above what your Beta predicted. Sharpe Ratio measures return earned per unit of volatility above the risk-free T-Bill rate (~6.5% in India). Above 1.0 is solid; above 1.5 is strong.",
+    "indian_example": "A portfolio earning 22% with 16% volatility (Sharpe ~0.97) is far healthier than a portfolio earning 22% with 35% volatility and stomach-churning crashes.",
+    "checklist": [
+      "Aim for a Sharpe Ratio near or above 1.0 over a full 1-year cycle.",
+      "Use Sortino Ratio when you care specifically about downside volatility.",
+      "Test in the What-If Simulator whether trimming high-volatility laggards raises your Sharpe."
+    ],
+    "trigger_key": "always_useful",
+    "quiz": [
+      {
+        "question": "If Portfolio A and Portfolio B both return 18%, which one has a higher Sharpe Ratio?",
+        "options": [
+          "The one with lower annualized volatility",
+          "The one with higher annualized volatility",
+          "They always have the exact same Sharpe Ratio"
+        ],
+        "correct_index": 0,
+        "explanation": "Sharpe Ratio divides excess return by volatility, so achieving the same return with smoother volatility yields a higher Sharpe."
+      },
+      {
+        "question": "What does a Portfolio Beta of 0.90 imply?",
+        "options": [
+          "Portfolio tends to move slightly less than NIFTY 50 during market swings",
+          "Portfolio is guaranteed never to lose money",
+          "90% of the portfolio is in cash"
+        ],
+        "correct_index": 0,
+        "explanation": "Beta below 1.0 indicates lower sensitivity to broad index moves compared to NIFTY 50."
+      }
+    ]
+  },
+  {
+    "id": "moving_averages",
+    "track": "reading_trends",
+    "track_label": "Reading Price Trends",
+    "title": "50-DMA & 200-DMA: Spotting Healthy Uptrends vs Broken Charts",
+    "read_time_min": 2,
+    "difficulty": "Beginner",
+    "summary": "Use two simple moving averages to stop buying falling knives and recognize institutional support.",
+    "core_concept": "The 50-Day Moving Average (50-DMA) tracks the medium-term trend, while the 200-DMA tracks the long-term institutional trend. When a stock trades above both and 50-DMA > 200-DMA, buyers are in control. When price sinks below both moving averages, rallies often stall as trapped holders sell on bounces.",
+    "indian_example": "Before adding more money to a losing stock, check if it has at least reclaimed its 50-DMA so you are buying strength rather than catching a falling knife.",
+    "checklist": [
+      "Check Trend Regime in the Scorecard or Stock Explorer before adding fresh capital.",
+      "Treat stocks below their 200-DMA cautiously until earnings or price structure improves.",
+      "Let Strong Uptrend leaders run instead of selling them too early."
+    ],
+    "trigger_key": "downtrend_stocks",
+    "quiz": [
+      {
+        "question": "Which price structure generally represents the healthiest uptrend?",
+        "options": [
+          "Price > 50-DMA and 50-DMA > 200-DMA",
+          "Price < 50-DMA and Price < 200-DMA",
+          "Price dropping 30% below 200-DMA"
+        ],
+        "correct_index": 0,
+        "explanation": "Price trading above rising 50-day and 200-day moving averages confirms both medium- and long-term buyer demand."
+      },
+      {
+        "question": "Why do many beginners get hurt buying a stock far below its 200-DMA?",
+        "options": [
+          "Trapped buyers often sell into small bounces, keeping the downtrend alive",
+          "Moving averages change the company's tax rate",
+          "NSE stops dividends below 200-DMA"
+        ],
+        "correct_index": 0,
+        "explanation": "Overhead supply from earlier buyers trying to break even often creates resistance in downtrends."
+      }
+    ]
+  },
+  {
+    "id": "rsi_momentum",
+    "track": "reading_trends",
+    "track_label": "Reading Price Trends",
+    "title": "RSI(14): Avoiding FOMO Peaks & Spotting Washouts",
+    "read_time_min": 2,
+    "difficulty": "Beginner",
+    "summary": "Learn how the Relative Strength Index helps time calmer entries without predicting tops.",
+    "core_concept": "RSI(14) scales recent 14-day gains vs losses from 0 to 100. Readings above 70 suggest a stock has rallied very fast and may pause or pull back (overbought). Readings below 30 suggest heavy recent selling (oversold). Note: strong leaders can stay above 70 during bull runs, while weak stocks can stay below 30 — always pair RSI with the 200-DMA trend.",
+    "indian_example": "If a strong 200-DMA leader pulls back to RSI 40–45, that is often a calmer entry than chasing it at RSI 82 after a 15% vertical spike.",
+    "checklist": [
+      "Avoid FOMO buying right after a spike pushes RSI above 75.",
+      "Never buy an RSI < 30 stock blindly if it is also in a 200-DMA downtrend.",
+      "Combine RSI with 6-month Relative Strength vs NIFTY 50."
+    ],
+    "trigger_key": "always_useful",
+    "quiz": [
+      {
+        "question": "An RSI(14) reading of 78 on a stock suggests what?",
+        "options": [
+          "The stock had strong recent upward momentum and may be stretched short-term",
+          "The company is bankrupt",
+          "The stock is guaranteed to double next week"
+        ],
+        "correct_index": 0,
+        "explanation": "RSI above 70 indicates stretched short-term upward momentum, where pullbacks or consolidations become more common."
+      },
+      {
+        "question": "Why shouldn't you buy every stock with RSI below 30?",
+        "options": [
+          "Stocks in structural downtrends can stay oversold while continuing to fall",
+          "RSI below 30 means trading is suspended",
+          "RSI only works on mutual funds"
+        ],
+        "correct_index": 0,
+        "explanation": "Oversold readings without trend support can simply be a strong downtrend in motion."
+      }
+    ]
+  },
+  {
+    "id": "drawdown_math",
+    "track": "reading_trends",
+    "track_label": "Reading Price Trends",
+    "title": "Drawdown Math & Value at Risk (VaR)",
+    "read_time_min": 3,
+    "difficulty": "Intermediate",
+    "summary": "Understand the asymmetric math of losses and what 95% Value at Risk tells you in rupees.",
+    "core_concept": "Losses and gains are asymmetric: a -20% drop needs +25% to recover, a -33% drop needs +50%, and a -50% crash requires a full +100% double just to break even! Value at Risk (95% VaR) translates daily volatility into rupees: if 1-day 95% VaR is ₹25,000, on 19 out of 20 normal days your loss should stay within ₹25,000, while 1 out of 20 days can exceed it.",
+    "indian_example": "A holding down -38% from cost needs more than +61% just to return to your original buy price — which is why capping big losses early protects compounding.",
+    "checklist": [
+      "Check the Deep 52-Week Drawdown table in Triage for holdings >= 25% off peak.",
+      "Use 1-Day and 1-Month VaR to verify you can emotionally handle normal portfolio swings.",
+      "Define a thesis invalidation point before entering any new trade."
+    ],
+    "trigger_key": "deep_drawdown",
+    "quiz": [
+      {
+        "question": "If a stock falls -50% from ₹100 to ₹50, what percentage gain does it need to return to ₹100?",
+        "options": [
+          "+50%",
+          "+75%",
+          "+100%"
+        ],
+        "correct_index": 2,
+        "explanation": "Going from ₹50 back to ₹100 is a ₹50 gain on a ₹50 base, which equals +100%."
+      },
+      {
+        "question": "If your 1-day 95% VaR is ₹30,000, what does that mean?",
+        "options": [
+          "You will lose ₹30,000 every day",
+          "On roughly 95% of normal trading days, daily loss should not exceed ₹30,000 (tail days can be worse)",
+          "Your maximum possible loss ever is ₹30,000"
+        ],
+        "correct_index": 1,
+        "explanation": "95% VaR estimates normal-regime risk threshold, not an absolute worst-case cap."
+      }
+    ]
+  },
+  {
+    "id": "disposition_effect",
+    "track": "psychology_taxes",
+    "track_label": "Psychology & Indian Taxes",
+    "title": "The Disposition Effect: Selling Winners Early & Holding Losers",
+    "read_time_min": 3,
+    "difficulty": "Beginner",
+    "summary": "Recognize the #1 behavioral trap among retail traders — and how your own closed trades reveal it.",
+    "core_concept": "In behavioral finance, the Disposition Effect is our natural urge to lock in small green profits quickly ('nobody went broke taking a profit') while refusing to sell losing stocks ('I will exit when it comes back to my buy price'). Over time, this leaves you with small average wins and big, slow-bleeding losses.",
+    "indian_example": "If your realized trade ledger shows winning trades held an average of 90 days while losing trades sit for 300+ days, you are giving losers more time and capital than winners.",
+    "checklist": [
+      "Review your Disposition Ratio in the Trade Forensics tab.",
+      "Instead of selling a strong winner just because it is up +15%, trail a stop-loss.",
+      "Ask of every loser: 'If I had cash today, would I buy this stock again?'"
+    ],
+    "trigger_key": "disposition_bias",
+    "quiz": [
+      {
+        "question": "What does a Disposition Ratio of 1.6x (avg loss hold 320d vs avg win hold 200d) indicate?",
+        "options": [
+          "You hold losing trades significantly longer than winning trades",
+          "You cut losers faster than winners",
+          "You only trade intraday"
+        ],
+        "correct_index": 0,
+        "explanation": "A ratio above 1.3x–1.5x means losers stay in the portfolio much longer than winners."
+      },
+      {
+        "question": "Which habit helps counter the Disposition Effect?",
+        "options": [
+          "Never check your portfolio",
+          "Using trailing stops on winners and objective thesis reviews on losers",
+          "Selling every stock as soon as it hits +5%"
+        ],
+        "correct_index": 1,
+        "explanation": "Trailing stops let winners compound while thesis-based exits prevent small losses from turning into multi-year traps."
+      }
+    ]
+  },
+  {
+    "id": "averaging_down_trap",
+    "track": "psychology_taxes",
+    "track_label": "Psychology & Indian Taxes",
+    "title": "When Averaging Down Turns a Small Mistake Into a Big Loss",
+    "read_time_min": 2,
+    "difficulty": "Beginner",
+    "summary": "Know the difference between adding to a temporary dip in a compounder vs throwing good money at a broken thesis.",
+    "core_concept": "Lowering your average buy price feels comforting psychologically, but it increases your rupee exposure to a stock that the market is actively repricing downward. Averaging down only makes sense if earnings, balance sheet health, and long-term business moat remain intact — never just because the price looks 'cheap' vs your buy price.",
+    "indian_example": "Adding twice to a stock falling from ₹5,000 to ₹3,600 without checking quarterly profit growth turns a 1.5% starter error into a 4% portfolio drag.",
+    "checklist": [
+      "Never average down purely to lower your break-even price.",
+      "Require concrete evidence of business recovery (earnings beat or 50-DMA reclaim) first.",
+      "Cap maximum weight in any recovery bet at 3–4% of your portfolio."
+    ],
+    "trigger_key": "deep_drawdown",
+    "quiz": [
+      {
+        "question": "When is adding to a declining stock reasonable?",
+        "options": [
+          "Whenever it drops 10% below your buy price",
+          "Only when the core business fundamentals remain intact and position weight stays within your risk limit",
+          "Only when you want to break even faster"
+        ],
+        "correct_index": 1,
+        "explanation": "Adding on dips works for high-quality businesses facing temporary macro noise, not deteriorating fundamentals."
+      },
+      {
+        "question": "What is the biggest hidden danger of repeated averaging down?",
+        "options": [
+          "Portfolio concentration rises right inside your weakest-performing stock",
+          "Brokerage becomes negative",
+          "Your holding period resets to zero"
+        ],
+        "correct_index": 0,
+        "explanation": "Averaging down concentrates capital in a losing position if the thesis turns out wrong."
+      }
+    ]
+  },
+  {
+    "id": "indian_tax_harvesting",
+    "track": "psychology_taxes",
+    "track_label": "Psychology & Indian Taxes",
+    "title": "Indian STCG (20%), LTCG (12.5%) & Tax-Loss Harvesting",
+    "read_time_min": 3,
+    "difficulty": "Intermediate",
+    "summary": "Keep more of your returns legally by understanding Indian equity capital gains rules and loss offsets.",
+    "core_concept": "In India (post-July 2024 rules), listed equity gains held under 12 months are Short-Term Capital Gains (STCG) taxed at 20%, while gains held 12+ months are Long-Term Capital Gains (LTCG) taxed at 12.5% above the ₹1.25 lakh annual exemption. Tax-Loss Harvesting means booking genuine unrealized losses on weak stocks before March 31 to offset realized gains and reduce your tax bill.",
+    "indian_example": "If you booked ₹2,00,000 in STCG this financial year (₹40,000 tax at 20%) and book ₹50,000 of loss from dead laggards, your taxable STCG drops to ₹1,50,000 — saving ₹10,000 in tax while freeing capital for better stocks.",
+    "checklist": [
+      "Record purchase dates on open holdings so you know which stocks are near the 12-month LTCG mark.",
+      "Use the Tax-Loss Harvesting Optimizer in Trade Forensics before financial year-end.",
+      "Never harvest a loss on a stock solely for tax if you want to avoid wash-style re-entry costs — rotate thoughtfully."
+    ],
+    "trigger_key": "tax_harvest",
+    "quiz": [
+      {
+        "question": "In India, after how many months does a listed NSE stock qualify as Long-Term for capital gains?",
+        "options": [
+          "6 months",
+          "More than 12 months",
+          "36 months"
+        ],
+        "correct_index": 1,
+        "explanation": "Listed equity shares held for more than 12 months qualify for LTCG (12.5% above ₹1.25L annual exemption)."
+      },
+      {
+        "question": "What is Tax-Loss Harvesting?",
+        "options": [
+          "Realizing losses on underperforming holdings to offset taxable capital gains",
+          "Hiding brokerage statements",
+          "Only buying dividend stocks"
+        ],
+        "correct_index": 0,
+        "explanation": "Booking unrealized losses on laggards offsets realized gains legally and frees capital for stronger opportunities."
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "sector_allocation": {
+    "headline": "Financial Services leads portfolio weight at 34.6% across 3 stocks.",
+    "key_observations": [
+      "Top exposure: Financial Services holds 34.6% of your portfolio (+27.0% P&L).",
+      "Strongest contributor: Financial Services generated \u20b931,716 (+27.0%).",
+      "Biggest sector drag: Technology sits at \u20b9-21,060 (-23.2%)."
+    ],
+    "beginner_takeaway": "Shows how much of your live portfolio money sits in each industry sector (such as Financial Services, Industrials, or Energy). Balanced weights where no single sector exceeds 25\u201330%, and your largest sectors are contributing positive returns.",
+    "review_checklist": [
+      "Check if your top sector exceeds 25\u201330% total weight.",
+      "Review whether losses in the lagging sector are temporary or thesis-breaking."
+    ],
+    "related_lesson_id": "pe_and_sectors",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "equity_curve": {
+    "headline": "Portfolio returned -1.3% (Alpha -2.7%) with -18.5% max drawdown.",
+    "key_observations": [
+      "1-Year annualized return is -1.3% vs NIFTY 50's 1.6%.",
+      "Risk-adjusted Sharpe Ratio is -0.47 with Beta 1.05.",
+      "Peak-to-trough drawdown reached -18.5% compared to NIFTY 50's -15.6%."
+    ],
+    "beginner_takeaway": "Compares how \u20b9100 invested across your current portfolio weights would have grown over the last 12 months versus \u20b9100 in the NIFTY 50 index. Your portfolio climbs steadily with NIFTY 50 or recovers faster after market dips (positive Alpha).",
+    "review_checklist": [
+      "Test in What-If Simulator if trimming critical laggards improves Sharpe further.",
+      "Confirm you are comfortable with the 1-Day 95% VaR rupee swing."
+    ],
+    "related_lesson_id": "risk_adjusted_returns",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "underwater_drawdown": {
+    "headline": "Portfolio returned -1.3% (Alpha -2.7%) with -18.5% max drawdown.",
+    "key_observations": [
+      "1-Year annualized return is -1.3% vs NIFTY 50's 1.6%.",
+      "Risk-adjusted Sharpe Ratio is -0.47 with Beta 1.05.",
+      "Peak-to-trough drawdown reached -18.5% compared to NIFTY 50's -15.6%."
+    ],
+    "beginner_takeaway": "Tracks how far your portfolio and NIFTY 50 fell from their previous highest peak at every point over the past year. Your portfolio's blue area stays shallower than NIFTY 50's red area during market corrections.",
+    "review_checklist": [
+      "Test in What-If Simulator if trimming critical laggards improves Sharpe further.",
+      "Confirm you are comfortable with the 1-Day 95% VaR rupee swing."
+    ],
+    "related_lesson_id": "drawdown_math",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "risk_return_quadrant": {
+    "headline": "3 Steady Compounders vs 2 High-Risk Laggards detected across your portfolio.",
+    "key_observations": [
+      "Top health leaders: ICICIBANK (92), BAJFINANCE (84), SUNPHARMA (72).",
+      "Lowest health scores: ASHOKLEY (36), BPCL (33), ABFRL (11).",
+      "2 holdings currently sit in the High-Risk Laggards quadrant (high swing + negative P&L)."
+    ],
+    "beginner_takeaway": "Plots every stock by its daily price swing (Annualized Volatility on X-axis) against your unrealized return % (Y-axis). Bubble size reflects portfolio weight. Your biggest bubbles sit in the top-left or top-right (winners with controlled risk).",
+    "review_checklist": [
+      "Review every stock in the bottom-right quadrant before allocating new cash.",
+      "Avoid sizing high-volatility stocks larger than steady compounders."
+    ],
+    "related_lesson_id": "market_cap_risk",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "correlation_clusters": {
+    "headline": "Portfolio average pairwise correlation is 0.30 with 12 elevated pairs.",
+    "key_observations": [
+      "Overall pairwise correlation of 0.30 indicates healthy cross-stock diversification.",
+      "Tightest pair: BPCL & IOC (r = 0.86, combined weight 11.7%).",
+      "Second cluster: INFY & TCS (r = 0.79)."
+    ],
+    "beginner_takeaway": "Measures how strongly pairs of your stocks move together day by day (correlation r from -1.0 to +1.0). Average pairwise correlation across the whole portfolio stays below 0.35.",
+    "review_checklist": [
+      "Treat pairs with r >= 0.75 as one combined position when assessing risk.",
+      "Consider keeping only your highest-conviction stock in duplicate sub-sectors."
+    ],
+    "related_lesson_id": "correlation_clusters",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "holding_horizon": {
+    "headline": "Profit Factor 1.24 | Disposition Ratio 8.52x.",
+    "key_observations": [
+      "Average winning hold is 42 days vs 356 days for losing trades.",
+      "Sweet-spot horizon: 31\u201390d (100.0% win rate, \u20b930,885 net P&L).",
+      "Weakest horizon: >365d (\u20b9-16,400 across 4 lots)."
+    ],
+    "beginner_takeaway": "Groups all your past closed trades by how many days you held them, showing which timeframe actually generated profits. Positive P&L across your primary holding style with controlled losses in longer buckets.",
+    "review_checklist": [
+      "Double down on the holding horizon where your win rate and expectancy are strongest.",
+      "Set objective exit rules so short-term trades do not turn into involuntary multi-year losses."
+    ],
+    "related_lesson_id": "disposition_effect",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "cumulative_realized": {
+    "headline": "Profit Factor 1.24 | Disposition Ratio 8.52x.",
+    "key_observations": [
+      "Average winning hold is 42 days vs 356 days for losing trades.",
+      "Sweet-spot horizon: 31\u201390d (100.0% win rate, \u20b930,885 net P&L).",
+      "Weakest horizon: >365d (\u20b9-16,400 across 4 lots)."
+    ],
+    "beginner_takeaway": "Shows your running total booked profits and losses month by month across your entire trading history. Smooth staircase climb with shallow, short-lived dips.",
+    "review_checklist": [
+      "Double down on the holding horizon where your win rate and expectancy are strongest.",
+      "Set objective exit rules so short-term trades do not turn into involuntary multi-year losses."
+    ],
+    "related_lesson_id": "averaging_down_trap",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  },
+  "yearly_realized": {
+    "headline": "Profit Factor 1.24 | Disposition Ratio 8.52x.",
+    "key_observations": [
+      "Average winning hold is 42 days vs 356 days for losing trades.",
+      "Sweet-spot horizon: 31\u201390d (100.0% win rate, \u20b930,885 net P&L).",
+      "Weakest horizon: >365d (\u20b9-16,400 across 4 lots)."
+    ],
+    "beginner_takeaway": "Breaks down your booked profits and losses by calendar year, separated into Short-Term (<12 months) and Long-Term (>=12 months). Consistent positive years and mindful tax planning when STCG grows large.",
+    "review_checklist": [
+      "Double down on the holding horizon where your win rate and expectancy are strongest.",
+      "Set objective exit rules so short-term trades do not turn into involuntary multi-year losses."
+    ],
+    "related_lesson_id": "indian_tax_harvesting",
+    "provider_used": "builtin",
+    "disclaimer": "Educational analytics only \u2014 not SEBI-registered investment advice. Use these observations for your own research and execute trades only through your broker."
+  }
+}

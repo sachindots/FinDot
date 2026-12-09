@@ -1,0 +1,71 @@
+{
+  "indices": [
+    {
+      "symbol": "^NSEI",
+      "name": "NIFTY 50",
+      "ltp": 25963.349609375,
+      "prev_close": 25935.349609375,
+      "day_change": 28.0,
+      "day_change_pct": 0.10796075789114745,
+      "week52_high": 26373.19921875,
+      "week52_low": 22179.900390625,
+      "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+      "description": "Broad Indian top-50 benchmark"
+    },
+    {
+      "symbol": "^BSESN",
+      "name": "SENSEX",
+      "ltp": 84492.7890625,
+      "prev_close": 84406.9375,
+      "day_change": 85.8515625,
+      "day_change_pct": 0.10171150031358502,
+      "week52_high": null,
+      "week52_low": null,
+      "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+      "description": "30-stock BSE blue-chip index"
+    },
+    {
+      "symbol": "^NSEBANK",
+      "name": "BANK NIFTY",
+      "ltp": 64295.94921875,
+      "prev_close": 64155.6484375,
+      "day_change": 140.30078125,
+      "day_change_pct": 0.21868811970107366,
+      "week52_high": null,
+      "week52_low": null,
+      "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+      "description": "Indian banking & financial bellwether"
+    },
+    {
+      "symbol": "^CNXIT",
+      "name": "NIFTY IT",
+      "ltp": 35143.75,
+      "prev_close": 34655.8984375,
+      "day_change": 487.8515625,
+      "day_change_pct": 1.4077013856091867,
+      "week52_high": null,
+      "week52_low": null,
+      "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+      "description": "Indian IT exporters index"
+    },
+    {
+      "symbol": "^INDIAVIX",
+      "name": "INDIA VIX",
+      "ltp": 14.432499885559082,
+      "prev_close": 14.430000305175781,
+      "day_change": 0.0024995803833007812,
+      "day_change_pct": 0.017322109012043656,
+      "week52_high": null,
+      "week52_low": null,
+      "fetched_at": "2026-12-09T14:22:40.082701+00:00",
+      "description": "Market fear / expected 30-day volatility"
+    }
+  ],
+  "mood": {
+    "label": "Calm / Range-Bound",
+    "color": "sky",
+    "guidance": "Markets are steady with low volatility (VIX 14.4). Ideal time to study fundamentals, rebalance laggards, and build your watchlist.",
+    "vix": 14.43
+  },
+  "fetched_at": "2026-12-09T14:22:41.852454+00:00"
+}
